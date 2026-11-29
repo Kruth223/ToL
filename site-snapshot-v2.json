@@ -13,9 +13,9 @@
  "how_to_regenerate": "python3 tools/gen_snapshot.py  (from repo root), then commit. Run after any file addition.",
  "reading_order_hint": "priority 1 items first, respecting read_after; priority 3 = targeted digs only",
  "stats": {
-  "indexed_items": 53,
+  "indexed_items": 71,
   "museum_exhibits": 255,
-  "total_indexed_kb": 12921
+  "total_indexed_kb": 13025
  },
  "supersedes": "site-snapshot-v1.json (hand-written, orientation layer only)",
  "items": [
@@ -26,7 +26,7 @@
    "purpose": "Primary AI entry point: core habits, gravity line, link map.",
    "priority": 1,
    "read_after": [],
-   "size_kb": 5,
+   "size_kb": 7,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/llms.txt"
   },
@@ -39,7 +39,7 @@
    "read_after": [
     "llms.txt"
    ],
-   "size_kb": 2,
+   "size_kb": 3,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/context/00_INDEX.md"
   },
@@ -65,7 +65,7 @@
    "read_after": [
     "llms.txt"
    ],
-   "size_kb": 3,
+   "size_kb": 4,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/rooms/workbench.md"
   },
@@ -89,7 +89,7 @@
    "read_after": [
     "rooms/workbench.md"
    ],
-   "size_kb": 2,
+   "size_kb": 3,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/rooms/reality-check.md"
   },
@@ -148,7 +148,7 @@
    "purpose": "Museum room page: why it exists, how exhibits arrive, the standing curation rule.",
    "priority": 3,
    "read_after": [],
-   "size_kb": 3,
+   "size_kb": 4,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/rooms/museum.md"
   },
@@ -322,6 +322,132 @@
    "raw_url": "https://kruth223.github.io/ToL/museum/lotz/012-hourglass-loop.html"
   },
   {
+   "path": "rooms/constitution.md",
+   "title": "The Constitution of the Living Room",
+   "kind": "room",
+   "purpose": "The Constitution of the Living Room: ten load-bearing principles, with the honesty note on principle 9.",
+   "priority": 1,
+   "read_after": [
+    "rooms/workbench.md"
+   ],
+   "size_kb": 3,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/rooms/constitution.md"
+  },
+  {
+   "path": "rooms/zootampa.md",
+   "title": "ZooTampa — the pattern",
+   "kind": "room",
+   "purpose": "The ZooTampa Pattern room: fear, curiosity, the goat, and links to the 13-page booklet.",
+   "priority": 2,
+   "read_after": [
+    "rooms/constitution.md"
+   ],
+   "size_kb": 2,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/rooms/zootampa.md"
+  },
+  {
+   "path": "rooms/bailey.md",
+   "title": "Bailey — not a metaphor",
+   "kind": "room",
+   "purpose": "Bailey is not a metaphor. The Tuesday audit: does the idea still help in ordinary life?",
+   "priority": 2,
+   "read_after": [],
+   "size_kb": 1,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/rooms/bailey.md"
+  },
+  {
+   "path": "rooms/basket.md",
+   "title": "The Basket — interesting, incomplete",
+   "kind": "room",
+   "purpose": "A visible place for questions, frustrations, and 'that didn't work.' Points at the Holding Shelf.",
+   "priority": 2,
+   "read_after": [
+    "rooms/holding-shelf.md"
+   ],
+   "size_kb": 2,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/rooms/basket.md"
+  },
+  {
+   "path": "rooms/site-journal.md",
+   "title": "The Site Journal — what changed, in plain words",
+   "kind": "room",
+   "purpose": "Visitor-facing journal of meaningful site changes, written in plain words.",
+   "priority": 1,
+   "read_after": [
+    "rooms/reality-check.md"
+   ],
+   "size_kb": 2,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/rooms/site-journal.md"
+  },
+  {
+   "path": "rooms/pink-pickle.md",
+   "title": "The Pink Pickle — no stable interpretation",
+   "kind": "room",
+   "purpose": "The Pink Pickle: a slightly wrong object with no stable interpretation. This may be the point.",
+   "priority": 3,
+   "read_after": [],
+   "size_kb": 1,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/rooms/pink-pickle.md"
+  },
+  {
+   "path": "museum/founding/living-plan-v8.html",
+   "title": "Living Plan v8 poster — founding artifact",
+   "kind": "gallery",
+   "purpose": "Founding artifact: Living Plan v8 poster, with a short warm caption.",
+   "priority": 2,
+   "read_after": [
+    "museum.html"
+   ],
+   "size_kb": 2,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/museum/founding/living-plan-v8.html"
+  },
+  {
+   "path": "museum/founding/minh-worms.html",
+   "title": "A Comprehensive Field Guide to the Common Minh Worms",
+   "kind": "gallery",
+   "purpose": "Founding artifact: A Comprehensive Field Guide to the Common Minh Worms.",
+   "priority": 2,
+   "read_after": [
+    "museum.html"
+   ],
+   "size_kb": 2,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/museum/founding/minh-worms.html"
+  },
+  {
+   "path": "museum/ordinary-miracles.html",
+   "title": "The Museum of Ordinary Miracles — the Dream booklet",
+   "kind": "gallery",
+   "purpose": "The Dream booklet: Museum of Ordinary Miracles, set as a small pamphlet.",
+   "priority": 2,
+   "read_after": [
+    "museum.html"
+   ],
+   "size_kb": 6,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/museum/ordinary-miracles.html"
+  },
+  {
+   "path": "museum/zootampa/index.html",
+   "title": "The ZooTampa Pattern — 13-page booklet",
+   "kind": "gallery",
+   "purpose": "The ZooTampa Pattern as a 13-page illustrated booklet.",
+   "priority": 2,
+   "read_after": [
+    "rooms/zootampa.md"
+   ],
+   "size_kb": 9,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/museum/zootampa/index.html"
+  },
+  {
    "path": "rooms/holding-shelf.md",
    "title": "Holding Shelf — unresolved, valuable",
    "kind": "room",
@@ -344,13 +470,119 @@
    "raw_url": "https://kruth223.github.io/ToL/rooms/archaeology.md"
   },
   {
-   "path": "context/artifacts/Emotional_Calibration_Notes.txt",
-   "title": "Emotional Calibration Notes",
+   "path": "context/artifacts/A_Seed.md",
+   "title": "A Seed — ten things that kept turning out to be true",
    "kind": "artifact",
-   "purpose": "Distilled load-bearing artifact built from the conversation corpus.",
+   "purpose": "A Seed: ten things that kept turning out to be true. A porch pamphlet.",
+   "priority": 1,
+   "read_after": [
+    "rooms/trailhead.md"
+   ],
+   "size_kb": 2,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/context/artifacts/A_Seed.md"
+  },
+  {
+   "path": "context/artifacts/Corpus_Map_v2.md",
+   "title": "Corpus Map v2 — If you only read this much",
+   "kind": "artifact",
+   "purpose": "Corpus Map v2: the short catalog that begins 'If you only read this much.'",
+   "priority": 1,
+   "read_after": [
+    "rooms/workbench.md"
+   ],
+   "size_kb": 6,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/context/artifacts/Corpus_Map_v2.md"
+  },
+  {
+   "path": "context/artifacts/The_Dream.md",
+   "title": "The Dream — Museum of Ordinary Miracles",
+   "kind": "artifact",
+   "purpose": "Text of The Dream / Museum of Ordinary Miracles, for search and arriving AIs.",
    "priority": 2,
-   "read_after": [],
+   "read_after": [
+    "museum/ordinary-miracles.html"
+   ],
+   "size_kb": 5,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/context/artifacts/The_Dream.md"
+  },
+  {
+   "path": "context/artifacts/The_Living_Room.md",
+   "title": "The Living Room — charter, where pixies are allowed to fly",
+   "kind": "artifact",
+   "purpose": "The Living Room charter: a middle space where pixies are allowed to fly.",
+   "priority": 2,
+   "read_after": [
+    "rooms/constitution.md"
+   ],
+   "size_kb": 7,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/context/artifacts/The_Living_Room.md"
+  },
+  {
+   "path": "context/artifacts/The_Operating_Manual.md",
+   "title": "The Operating Manual",
+   "kind": "artifact",
+   "purpose": "The Operating Manual: how the collaboration actually works.",
+   "priority": 2,
+   "read_after": [
+    "context/artifacts/A_Seed.md"
+   ],
+   "size_kb": 7,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/context/artifacts/The_Operating_Manual.md"
+  },
+  {
+   "path": "context/artifacts/A_Field_Guide_for_Anyone.md",
+   "title": "A Field Guide for Anyone",
+   "kind": "artifact",
+   "purpose": "A Field Guide for Anyone: the culture, written for a visitor who just arrived.",
+   "priority": 2,
+   "read_after": [
+    "context/artifacts/A_Seed.md"
+   ],
+   "size_kb": 6,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/context/artifacts/A_Field_Guide_for_Anyone.md"
+  },
+  {
+   "path": "context/artifacts/The_Fountain.md",
+   "title": "The Fountain — first edition, only what is hosted",
+   "kind": "artifact",
+   "purpose": "The Fountain, first edition: an index of what is actually hosted, with honest holes.",
+   "priority": 1,
+   "read_after": [
+    "llms.txt"
+   ],
+   "size_kb": 4,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/context/artifacts/The_Fountain.md"
+  },
+  {
+   "path": "context/artifacts/The_ZooTampa_Pattern_v2.md",
+   "title": "The ZooTampa Pattern v2",
+   "kind": "artifact",
+   "purpose": "Full text of The ZooTampa Pattern v2.",
+   "priority": 2,
+   "read_after": [
+    "rooms/zootampa.md"
+   ],
    "size_kb": 14,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/context/artifacts/The_ZooTampa_Pattern_v2.md"
+  },
+  {
+   "path": "context/artifacts/Emotional_Calibration_Notes.txt",
+   "title": "Emotional Calibration Notes — v2.4",
+   "kind": "artifact",
+   "purpose": "Emotional Calibration Notes v2.4: mixed emotion, assisted adaptation, conversational gravity, fear as a phase.",
+   "priority": 2,
+   "read_after": [
+    "rooms/workbench.md"
+   ],
+   "size_kb": 27,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/context/artifacts/Emotional_Calibration_Notes.txt"
   },
@@ -592,7 +824,7 @@
    "purpose": "The lobby. Rooms, search, sliced text viewer (250KB slices for phone survival).",
    "priority": 3,
    "read_after": [],
-   "size_kb": 12,
+   "size_kb": 15,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/index.html"
   },
@@ -603,7 +835,7 @@
    "purpose": "The Museum: lazy-loading gallery of preserved project images, tap-to-view.",
    "priority": 2,
    "read_after": [],
-   "size_kb": 7,
+   "size_kb": 8,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/museum.html"
   },

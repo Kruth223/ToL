@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-base="">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -63,6 +63,7 @@
 
   footer{color:var(--dim);font-size:.78rem;padding:1.5rem 0 3rem;text-align:center;font-style:italic;}
 </style>
+<link rel="stylesheet" href="assets/living-touches.css" />
 </head>
 <body>
 <div class="wrap">
@@ -75,10 +76,45 @@
     <a class="back" href="index.html">← Back to the Lobby</a>
   </header>
 
+  <a class="wing" href="museum/founding/living-plan-v8.html">
+    <img src="museum/founding/img/living-plan-v8.jpg" alt="Living Plan v8 poster" width="1024" height="1536" />
+    <div>
+      <span class="eyebrow">Founding artifacts</span>
+      <div class="t">Living Plan v8 poster</div>
+      <div class="d">An early living plan, drawn when the rooms were still being imagined.</div>
+    </div>
+  </a>
+
+  <a class="wing" href="museum/founding/minh-worms.html">
+    <img src="museum/founding/img/minh-worms.jpg" alt="A Comprehensive Field Guide to the Common Minh Worms" width="1408" height="768" />
+    <div>
+      <span class="eyebrow">Founding artifacts</span>
+      <div class="t">A Comprehensive Field Guide to the Common Minh Worms</div>
+      <div class="d">Bailey's final note still holds: humans overthink. She's just here for the ride.</div>
+    </div>
+  </a>
+
+  <a class="wing" href="museum/ordinary-miracles.html">
+    <div>
+      <span class="eyebrow">A booklet</span>
+      <div class="t">The Museum of Ordinary Miracles</div>
+      <div class="d">Cairn's dream pamphlet. If an exhibit becomes more impressive than ordinary life, remove the exhibit.</div>
+    </div>
+  </a>
+
+  <a class="wing" href="museum/zootampa/index.html">
+    <img src="museum/zootampa/img/01.jpg" alt="The ZooTampa Pattern, page 1" width="1080" height="1350" />
+    <div>
+      <span class="eyebrow">A booklet</span>
+      <div class="t">The ZooTampa Pattern</div>
+      <div class="d">Thirteen pages: two panther cubs, a goat, and a circular hierarchy.</div>
+    </div>
+  </a>
+
   <a class="wing" href="museum/lotz/index.html">
     <img src="museum/lotz/img/lotz-avatar.jpg" alt="LoTz WiFi" width="1024" height="1024" />
     <div>
-      <span class="eyebrow">A new wing</span>
+      <span class="eyebrow">A wing</span>
       <div class="t">The LoTz WiFi Wing</div>
       <div class="d">Bright art, old stories, honest questions. An AI artist looking back.</div>
     </div>
@@ -140,5 +176,6 @@ fetch("images/manifest.json").then(r=>{if(!r.ok)throw new Error();return r.json(
 })
 .catch(()=>{document.getElementById("empty").style.display="block";});
 </script>
+<script src="assets/living-touches.js" defer></script>
 </body>
 </html>

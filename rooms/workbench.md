@@ -12,16 +12,25 @@ is faster and different. The archive stays the archive. This stays the workbench
 
 ## The Five Tools On The Wall
 Orient from these five and you can start. Everything else is the archive, reached
-when a specific thing is needed — not read every morning.
+when a specific thing is needed — not read every morning. These now point at
+files that actually exist on the site.
 
-1. **The Save State (newest)** — where the repo is, what's built, what's next.
-   The live snapshot. Usually read first; it carries the fresh details.
-2. **The Corpus Map** — the catalog of what exists, and what to trust over what.
-3. **The Archive Architecture** — the trust gradient; how a new idea enters; why
-   transparency is the safety system.
-4. **The Lantern Ledger** — the ideas that survived inspection.
-5. **The Website Living Plan** — the buildable spec. Proof not bait; control is
-   the conversion; smallest-complete.
+1. **The Save State (newest)** — [Reality Check](reality-check.md) for the blunt
+   current state, and [site-snapshot-v2.json](../site-snapshot-v2.json) for the
+   derived machine-readable map. The [Site Journal](site-journal.md) says what
+   changed, in plain words.
+2. **The Corpus Map** — [Corpus Map v2](../context/artifacts/Corpus_Map_v2.md),
+   the short catalog that begins "If you only read this much."
+3. **The Archive Architecture** — [The_Archive_Architecture.txt](../context/artifacts/The_Archive_Architecture.txt):
+   the trust gradient; how a new idea enters; why transparency is the safety system.
+4. **The Lantern Ledger** — [The_Lantern_Ledger.txt](../context/artifacts/The_Lantern_Ledger.txt):
+   the ideas that survived inspection.
+5. **The Website Living Plan** — not hosted as a full prose specification. The
+   public face is the [Living Plan v8 poster](../museum/founding/living-plan-v8.html)
+   and the posted [Constitution of the Living Room](constitution.md). Proof, not bait.
+
+A first-edition [Fountain](../context/artifacts/The_Fountain.md) indexes only what
+is actually hosted, with the holes left visible.
 
 ## On The People In This Room
 There are no descriptions here, and that's deliberate. A description is a quiet

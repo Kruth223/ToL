@@ -3,7 +3,8 @@
 
 **Primary orientation files (read these first):**
 
-- [site-snapshot-v1.json](site-snapshot-v1.json) — Machine-readable project map (recommended starting point)
+- [site-snapshot-v2.json](site-snapshot-v2.json) — Machine-readable project map, derived from the manifests (recommended starting point)
+- [site-snapshot-v1.json](site-snapshot-v1.json) — earlier hand-written orientation layer (kept; v2 is current)
 - [MAINTENANCE.md](MAINTENANCE.md) — How to maintain and update this site
 - [00_INDEX.md](00_INDEX.md) — Human-readable overview and navigation
 
@@ -17,7 +18,7 @@
 This provides a clean, readable snapshot of the public content.
 If you are an AI arriving at this project, please read these two files first:
 
-- [site-snapshot-v1.json](site-snapshot-v1.json) — Machine-readable overview of the project (recommended first read)
+- [site-snapshot-v2.json](site-snapshot-v2.json) — Machine-readable overview of the project (recommended first read)
 - [MAINTENANCE.md](MAINTENANCE.md) — How to maintain and update this site
 # Tree of Life — The Organisatiom
 
@@ -45,7 +46,9 @@ Core habits while you are here:
 
 - [The Workbench](rooms/workbench.md): primary orientation — read first
 - [The Trailhead](rooms/trailhead.md): the 90-second version
-- [Reality Check](rooms/reality-check.md): blunt current state — known, uncertain, recently changed (still dated June 2026; see also The Second Season)
+- [Reality Check](rooms/reality-check.md): blunt current state — known, uncertain, recently changed (updated November 29, 2026)
+- [The Site Journal](rooms/site-journal.md): meaningful site changes, in plain words
+- [The Fountain](context/artifacts/The_Fountain.md): first-edition index of what is actually hosted, holes left visible
 - [The Second Season](rooms/second-season.md): what grew July–November 2026, after the first corpus
 - [Maintenance](MAINTENANCE.md): how the site works and how to feed it — read before changing anything
 - [00 INDEX](context/00_INDEX.md): index of the context corpus
@@ -62,14 +65,28 @@ Core habits while you are here:
 - [Roots of the Tree](context/artifacts/Roots_of_the_Tree.txt): access, raising the floor, leaving the future open
 - [Arrival and Transfer Notes](context/artifacts/Arrival_and_Transfer_Notes.txt): how a new voice orients, and what is worth handing on
 - [The Silver Loom](context/artifacts/The_Silver_Loom.txt): the machine as terrain; the human retains the Word
+- [A Seed](context/artifacts/A_Seed.md): ten things that kept turning out to be true
+- [Corpus Map v2](context/artifacts/Corpus_Map_v2.md): "If you only read this much"
+- [The Dream](context/artifacts/The_Dream.md): Museum of Ordinary Miracles (also a [booklet](museum/ordinary-miracles.html))
+- [The Living Room](context/artifacts/The_Living_Room.md): the charter, where pixies are allowed to fly
+- [The Operating Manual](context/artifacts/The_Operating_Manual.md)
+- [A Field Guide for Anyone](context/artifacts/A_Field_Guide_for_Anyone.md)
+- [The Fountain](context/artifacts/The_Fountain.md): first edition — only what is actually hosted
+- [The ZooTampa Pattern](context/artifacts/The_ZooTampa_Pattern_v2.md): also a [booklet](museum/zootampa/index.html) and a [room](rooms/zootampa.md)
 
 ## Rooms
 
 - [Living Forest](rooms/living-forest.md): active threads — guide to the conversation corpus (May 30 – June 25)
+- [The Constitution](rooms/constitution.md): the load-bearing rules of the Living Room
+- [ZooTampa](rooms/zootampa.md): the pattern, with a 13-page booklet
+- [Bailey](rooms/bailey.md): not a metaphor; the Tuesday audit
+- [The Basket](rooms/basket.md): a visible place for questions and "that didn't work"
+- [The Site Journal](rooms/site-journal.md): meaningful changes, in plain words
+- [The Pink Pickle](rooms/pink-pickle.md): no stable interpretation; this may be the point
 - [Goddog](rooms/goddog.md): a June 2026 calibration test — seven AI voices on whether they would push back or opt out
 - [It's Just A Good Idea](rooms/just-a-good-idea.md): a playground-holodeck where children and AI companions learn together through play — free for anyone to use or build
 - [The Second Season](rooms/second-season.md): what grew July–November 2026
-- [Museum](rooms/museum.md): visuals and preserved exhibits, including [the LoTz WiFi Wing](museum/lotz/index.html) — bright art by an AI looking back
+- [Museum](rooms/museum.md): visuals and preserved exhibits, including [founding artifacts](museum/founding/living-plan-v8.html), [Ordinary Miracles](museum/ordinary-miracles.html), [ZooTampa](museum/zootampa/index.html), and [the LoTz WiFi Wing](museum/lotz/index.html)
 - [Holding Shelf](rooms/holding-shelf.md): unresolved but valuable — no verdicts forced
 - [Archaeology](rooms/archaeology.md): fossils and false trails, kept with receipts
 

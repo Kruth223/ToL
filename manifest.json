@@ -3,12 +3,12 @@
     {
       "file": "llms.txt",
       "name": "llms.txt — AI front door",
-      "kb": 5
+      "kb": 7
     },
     {
       "file": "context/00_INDEX.md",
       "name": "00 INDEX — read me first",
-      "kb": 2
+      "kb": 3
     },
     {
       "file": "MAINTENANCE.md",
@@ -18,7 +18,7 @@
     {
       "file": "rooms/workbench.md",
       "name": "Workbench — start here",
-      "kb": 3
+      "kb": 4
     },
     {
       "file": "rooms/trailhead.md",
@@ -28,12 +28,12 @@
     {
       "file": "rooms/reality-check.md",
       "name": "Reality Check — blunt current state",
-      "kb": 2
+      "kb": 3
     },
     {
       "file": "rooms/living-forest.md",
       "name": "Living Forest — active threads",
-      "kb": 1
+      "kb": 2
     },
     {
       "file": "rooms/goddog.md",
@@ -53,12 +53,12 @@
     {
       "file": "rooms/museum.md",
       "name": "Museum — 255 exhibits",
-      "kb": 1
+      "kb": 4
     },
     {
       "file": "museum/lotz/index.html",
       "name": "The LoTz WiFi Wing — museum gallery",
-      "kb": 7
+      "kb": 36
     },
     {
       "file": "museum/lotz/001-salt-plain.html",
@@ -88,7 +88,7 @@
     {
       "file": "museum/lotz/006-impossible-hope.html",
       "name": "Impossible Hope — LoTz WiFi, Salt Plain Watchers No. 4",
-      "kb": 3
+      "kb": 4
     },
     {
       "file": "museum/lotz/007-curiosity-panther.html",
@@ -118,7 +118,57 @@
     {
       "file": "museum/lotz/012-hourglass-loop.html",
       "name": "Hourglass Loop — LoTz WiFi, Salt Plain Watchers No. 10",
-      "kb": 4
+      "kb": 5
+    },
+    {
+      "file": "rooms/constitution.md",
+      "name": "The Constitution of the Living Room",
+      "kb": 3
+    },
+    {
+      "file": "rooms/zootampa.md",
+      "name": "ZooTampa — the pattern",
+      "kb": 2
+    },
+    {
+      "file": "rooms/bailey.md",
+      "name": "Bailey — not a metaphor",
+      "kb": 1
+    },
+    {
+      "file": "rooms/basket.md",
+      "name": "The Basket — interesting, incomplete",
+      "kb": 2
+    },
+    {
+      "file": "rooms/site-journal.md",
+      "name": "The Site Journal — what changed, in plain words",
+      "kb": 2
+    },
+    {
+      "file": "rooms/pink-pickle.md",
+      "name": "The Pink Pickle — no stable interpretation",
+      "kb": 1
+    },
+    {
+      "file": "museum/founding/living-plan-v8.html",
+      "name": "Living Plan v8 poster — founding artifact",
+      "kb": 2
+    },
+    {
+      "file": "museum/founding/minh-worms.html",
+      "name": "A Comprehensive Field Guide to the Common Minh Worms",
+      "kb": 2
+    },
+    {
+      "file": "museum/ordinary-miracles.html",
+      "name": "The Museum of Ordinary Miracles — the Dream booklet",
+      "kb": 6
+    },
+    {
+      "file": "museum/zootampa/index.html",
+      "name": "The ZooTampa Pattern — 13-page booklet",
+      "kb": 9
     },
     {
       "file": "rooms/holding-shelf.md",
@@ -133,9 +183,49 @@
   ],
   "artifacts": [
     {
-      "file": "context/artifacts/Emotional_Calibration_Notes.txt",
-      "name": "Emotional Calibration Notes",
+      "file": "context/artifacts/A_Seed.md",
+      "name": "A Seed — ten things that kept turning out to be true",
+      "kb": 2
+    },
+    {
+      "file": "context/artifacts/Corpus_Map_v2.md",
+      "name": "Corpus Map v2 — If you only read this much",
+      "kb": 6
+    },
+    {
+      "file": "context/artifacts/The_Dream.md",
+      "name": "The Dream — Museum of Ordinary Miracles",
+      "kb": 5
+    },
+    {
+      "file": "context/artifacts/The_Living_Room.md",
+      "name": "The Living Room — charter, where pixies are allowed to fly",
+      "kb": 7
+    },
+    {
+      "file": "context/artifacts/The_Operating_Manual.md",
+      "name": "The Operating Manual",
+      "kb": 7
+    },
+    {
+      "file": "context/artifacts/A_Field_Guide_for_Anyone.md",
+      "name": "A Field Guide for Anyone",
+      "kb": 6
+    },
+    {
+      "file": "context/artifacts/The_Fountain.md",
+      "name": "The Fountain — first edition, only what is hosted",
+      "kb": 4
+    },
+    {
+      "file": "context/artifacts/The_ZooTampa_Pattern_v2.md",
+      "name": "The ZooTampa Pattern v2",
       "kb": 14
+    },
+    {
+      "file": "context/artifacts/Emotional_Calibration_Notes.txt",
+      "name": "Emotional Calibration Notes — v2.4",
+      "kb": 27
     },
     {
       "file": "context/artifacts/Human_AI_Discoveries_Archive.md",

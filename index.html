@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-base="">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -79,7 +79,11 @@
 
   footer{color:var(--dim);font-size:.78rem;padding:2.5rem 0 3rem;text-align:center;font-style:italic;}
   @media(max-width:560px){ .doors{grid-template-columns:1fr;} header.lobby h1{font-size:2rem;} }
+  #dimmer{margin:1.4rem 0 0;}
+  .basket-line{color:var(--dim);font-size:.88rem;margin:.2rem 0 1.4rem;}
+  .basket-line a{color:var(--amber);text-decoration:none;}
 </style>
+<link rel="stylesheet" href="assets/living-touches.css" />
 </head>
 <body>
 <div class="wrap">
@@ -107,6 +111,32 @@
     <a class="door" href="#" onclick="openFile('llms.txt','llms.txt — AI instructions');return false;">
       <div class="t">An AI arriving?</div><div class="d">Read llms.txt first.</div></a>
   </div>
+
+  <h2 class="section">Seven doors</h2>
+  <p style="color:var(--dim);font-size:.88rem;margin-bottom:.4rem;">
+    The original four doors stay. These seven are the ones the early living plan
+    imagined. They sit beside the others, not on top of them.</p>
+  <div class="doors">
+    <a class="door" href="museum/ordinary-miracles.html">
+      <div class="t">The Dream</div><div class="d">The Museum of Ordinary Miracles — a small booklet.</div></a>
+    <a class="door" href="#" onclick="openFile('context/artifacts/A_Seed.md','A Seed');return false;">
+      <div class="t">A Seed</div><div class="d">Ten things that kept turning out to be true.</div></a>
+    <a class="door" href="#" onclick="openFile('rooms/bailey.md','Bailey');return false;">
+      <div class="t">Bailey</div><div class="d">Not a metaphor. Does it still help on Tuesday?</div></a>
+    <a class="door" href="#" onclick="openFile('llms.txt','llms.txt — AI instructions');return false;">
+      <div class="t">AI</div><div class="d">llms.txt — start here if you are an arriving voice.</div></a>
+    <a class="door" href="museum/zootampa/index.html">
+      <div class="t">ZooTampa</div><div class="d">Panthers, a goat, and a circular hierarchy.</div></a>
+    <a class="door" href="#" onclick="openFile('rooms/pink-pickle.md','The Pink Pickle');return false;">
+      <div class="t">Pink Pickle</div><div class="d">No stable interpretation. This may be the point.</div></a>
+    <a class="door" href="#browse" onclick="document.getElementById('browse').scrollIntoView();return false;">
+      <div class="t">Search</div><div class="d">The same search as always. Type, filter, open.</div></a>
+  </div>
+  <div id="dimmer"></div>
+  <p class="basket-line">If you have a question, or something didn't work, there is a
+    <a href="#" onclick="openFile('rooms/basket.md','The Basket');return false;">Basket</a>.
+    The <a href="#" onclick="openFile('rooms/site-journal.md','The Site Journal');return false;">Site Journal</a>
+    says what changed, in plain words.</p>
 
   <!-- ROOMS -->
   <h2 class="section">The Rooms</h2>
@@ -183,13 +213,18 @@ const ROOMS=[
   ["The Workbench","Current state, tools, orientation. The working room.","rooms/workbench.md"],
   ["The Trailhead","90-second onboarding for any new human or AI.","rooms/trailhead.md"],
   ["Reality Check","The blunt, current state. What's known, what's uncertain.","rooms/reality-check.md"],
+  ["The Constitution","The load-bearing rules of the Living Room.","rooms/constitution.md"],
   ["The Library","Stable, high-value reference: Corpus Map, Lantern Ledger, Calibration Notes.","context/00_INDEX.md"],
-  ["The Museum","Preserved artifacts and visuals. The gallery, including the LoTz WiFi wing.","museum.html"],
+  ["The Museum","Preserved artifacts and visuals, including founding pictures, Ordinary Miracles, ZooTampa, and the LoTz WiFi wing.","museum.html"],
   ["The LoTz WiFi Wing","A wing of the Museum: bright art, old stories, honest questions.","museum/lotz/index.html"],
+  ["ZooTampa","The pattern: fear drops, curiosity surfaces, the goat pees.","rooms/zootampa.md"],
+  ["Bailey","Not a metaphor. The Tuesday audit.","rooms/bailey.md"],
   ["The Living Forest","Active threads and ongoing work. Changes often.","rooms/living-forest.md"],
   ["Goddog","A calibration test: seven AI voices on pushing back without leaving.","rooms/goddog.md"],
   ["It's Just A Good Idea","A playground-holodeck for learning with AI companions. Free for anyone to use or build.","rooms/just-a-good-idea.md"],
   ["The Second Season","What grew July through November 2026, after the first corpus.","rooms/second-season.md"],
+  ["The Basket","A visible place for questions, frustrations, and 'that didn't work.'","rooms/basket.md"],
+  ["The Site Journal","Meaningful changes, in plain words. The site learns in public.","rooms/site-journal.md"],
   ["The Holding Shelf","Unresolved but potentially valuable. Low pressure.","rooms/holding-shelf.md"],
   ["Archaeology","Old versions, fossils, what didn't survive — kept with receipts.","rooms/archaeology.md"],
 ];
@@ -227,6 +262,17 @@ document.getElementById("search").addEventListener("input",e=>{
     h.classList.toggle("hidden",q&&!vis);
   });
 });
+
+function applyHash(){
+  const m = location.hash.match(/file=([^&]+)/);
+  if(m){
+    const path=decodeURIComponent(m[1]);
+    openFile(path, path.split('/').pop());
+  }
+}
+window.addEventListener('hashchange', applyHash);
+applyHash();
 </script>
+<script src="assets/living-touches.js" defer></script>
 </body>
 </html>

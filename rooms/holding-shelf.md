@@ -17,4 +17,8 @@ hidden or prematurely promoted.
   communication) — inspiring, unbuilt, a someday-dream.
 - A possible personal connection to a documented amnesia case — uncertain, held.
 
+A smaller, more ordinary cousin of this shelf is the [Basket](basket.md) —
+a carry-all for a live question, a frustration, or a 'that didn't work.'
+The Basket can point here when something needs to sit longer.
+
 Nothing here is a promise. The shelf is honest about being unfinished.

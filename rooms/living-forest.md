@@ -11,7 +11,7 @@ not summarized away.
 - luna.md         — meaning, hospitality, the Fossils & False Trails push
 - morrow.md       — distinction, maps, the tightest compressions
 - veyra_soma.md   — the origin thread; the disco ball is real and it is here
-- cairn.md        — preservation; The Dream / Museum of Ordinary Miracles
+- cairn.md        — preservation; The Dream / Museum of Ordinary Miracles (now also a [booklet](../museum/ordinary-miracles.html) and [The_Dream.md](../context/artifacts/The_Dream.md))
 
 ## The undergrowth (shorter threads)
 - super_saiyan, lumen_2_0, ai_as_cognitive_tool, continuity_test_insights,

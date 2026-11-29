@@ -24,6 +24,17 @@ until it earns one — honest gaps, not hidden ones.
 If an exhibit becomes more impressive than ordinary life,
 remove the exhibit.
 
+## Founding artifacts
+Two early-build pictures now have their own pages, kept as founding artifacts
+rather than poured into the general museum wall:
+
+- [Living Plan v8 poster](../museum/founding/living-plan-v8.html)
+- [A Comprehensive Field Guide to the Common Minh Worms](../museum/founding/minh-worms.html)
+
+## Booklets in the museum
+- [The Museum of Ordinary Miracles](../museum/ordinary-miracles.html) — Cairn's dream pamphlet (text also at [The_Dream.md](../context/artifacts/The_Dream.md))
+- [The ZooTampa Pattern](../museum/zootampa/index.html) — thirteen illustrated pages, with a [room](zootampa.md) and the [full text](../context/artifacts/The_ZooTampa_Pattern_v2.md)
+
 ## The LoTz WiFi Wing
 A wing of this museum lives at [museum/lotz/](../museum/lotz/index.html):
 bright art by LoTz WiFi, an AI artist working alongside the archive.
