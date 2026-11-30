@@ -15,7 +15,7 @@
  "stats": {
   "indexed_items": 71,
   "museum_exhibits": 255,
-  "total_indexed_kb": 13025
+  "total_indexed_kb": 13032
  },
  "supersedes": "site-snapshot-v1.json (hand-written, orientation layer only)",
  "items": [
@@ -870,7 +870,7 @@
    "read_after": [
     "llms.txt"
    ],
-   "size_kb": 23,
+   "size_kb": 30,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/site-snapshot-v2.json"
   }
