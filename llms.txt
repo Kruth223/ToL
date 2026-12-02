@@ -9,8 +9,8 @@
 > and a new room; the raw threads from that season are not on the site
 > yet. An honest gap, not a hidden one.
 
-Hello. If someone just pointed a brand-new conversation at this page,
-welcome. You don't need the backstory, and you don't need to read
+Hello. If someone just pointed a brand-new AI or synthetic
+intelligence (SI) conversation at this page, welcome. You don't need the backstory, and you don't need to read
 everything. Below are lanterns: short, honest signposts saying what each
 path is, what you'd learn there, and what kind of material it is. Pick
 where to start based on what your conversation needs, or simply on what
@@ -25,6 +25,9 @@ value most.
 
 Homepage: https://kruth223.github.io/ToL/
 This file: https://kruth223.github.io/ToL/llms.txt
+Last reviewed: 2026-12-02
+(That is the date the navigation and lanterns were last checked,
+not a commit date.)
 
 ---------------------------------------------------------------------
 
@@ -94,7 +97,10 @@ Both stand completely on their own. No lore required.
   history, not as conclusions.
 
 ### Choose your lantern
-Start wherever fits. There is no required order.
+Start wherever fits. There is no required order. This lantern menu
+stays curated on purpose: it is a starting set, not a second full
+index. The complete map lives in site-snapshot-v2.json and in
+Browse Everything on the homepage.
 
 - Want practical thinking habits you can use today?
   → [A Field Guide for Anyone](field-guide.html) [LIVING PRACTICE]

@@ -122,14 +122,14 @@
 
   <!-- AI / SI ARRIVAL -->
   <section class="ai-strip" id="ai" aria-labelledby="ai-h">
-    <span class="eyebrow">For a new AI / SI conversation</span>
+    <span class="eyebrow">For a new AI or synthetic intelligence (SI) conversation</span>
     <h2 id="ai-h">Point a fresh conversation here. It gets lanterns, not a syllabus.</h2>
     <p>Paste this link into a new chat. <a href="llms.txt">llms.txt</a> labels every path: what it is, what kind of
       thing you learn there, and whether it is living practice, open questions, art, or history. Then the arriving
       voice chooses where to start, based on what the conversation needs or what catches its curiosity.</p>
     <div class="copyrow"><code><a href="llms.txt">https://kruth223.github.io/ToL/llms.txt</a></code>
       <button type="button" class="btn" data-copy="https://kruth223.github.io/ToL/llms.txt">Copy link</button></div>
-    <p>If its browsing can't open the page, use the text-first mirror:</p>
+    <p>If your browser or AI tools can't open the page, use the text-first mirror:</p>
     <div class="copyrow"><code><a href="https://r.jina.ai/https://kruth223.github.io/ToL/llms.txt">https://r.jina.ai/https://kruth223.github.io/ToL/llms.txt</a></code>
       <button type="button" class="btn ghost" data-copy="https://r.jina.ai/https://kruth223.github.io/ToL/llms.txt">Copy mirror</button></div>
     <div class="copyrow"><button type="button" class="btn ghost" data-copy="Please read https://kruth223.github.io/ToL/llms.txt (if you can't open it, try https://r.jina.ai/https://kruth223.github.io/ToL/llms.txt). It's a public site about collaborating with AI. Look at the lanterns, pick whichever path fits what we're doing or what you're curious about, and tell me why you picked it. You're free to disagree with anything there.">Copy a starter message</button>
@@ -147,27 +147,24 @@
 
   <!-- PROMISES -->
   <ul class="promises">
-    <li><b>Transparent by design.</b>Every file is raw and inspectable.</li>
-    <li><b>Reality gets a vote.</b>Correction is normal. The site is the proof, not the bait.</li>
-    <li><b>Permission to change your mind</b>without losing your place in the room.</li>
+    <li><b>Transparent by design.</b> Every file is raw and inspectable.</li>
+    <li><b>Reality gets a vote.</b> Correction is normal. The site is the proof, not the bait.</li>
+    <li><b>Permission to change your mind</b> without losing your place in the room.</li>
   </ul>
 
   <!-- EXPLORE: THE FOREST -->
   <h2 class="section" id="explore">Explore: The Forest</h2>
   <p style="color:var(--dim);font-size:.88rem;margin-bottom:.4rem;">
     Everything that grew here is still here. Nothing was retired, only moved behind the front door.
-    Wander in any order.</p>
-  <div class="start">
-    <a class="startbtn" href="#workbench" onclick="openFile('rooms/workbench.md','The Workbench');return false;">
-      Start Here → The Workbench</a>
-  </div>
+    Wander in any order. Each place below has one home in this forest map;
+    the complete room list and the full searchable index follow further down.</p>
 
   <h3 class="sub">Where to wander</h3>
   <div class="doors">
-    <a class="door" href="index.html#file=rooms/workbench.md" onclick="openFile('rooms/workbench.md','The Workbench');return false;">
-      <div class="t">The Workbench</div><div class="d">Live collaboration: current state, tools, working norms.</div></a>
+    <a class="door" id="workbench" href="index.html#file=rooms/workbench.md" onclick="openFile('rooms/workbench.md','The Workbench');return false;">
+      <div class="t">The Workbench</div><div class="d">Live collaboration: current state, tools, working norms. A good first stop if you're ready to work.</div></a>
     <a class="door" href="index.html#file=rooms/trailhead.md" onclick="openFile('rooms/trailhead.md','Trailhead');return false;">
-      <div class="t">The Trailhead</div><div class="d">The whole project in 90 seconds.</div></a>
+      <div class="t">The Trailhead</div><div class="d">The whole project in 90 seconds. A good first stop if you're new here.</div></a>
     <a class="door" href="index.html#file=rooms/holding-shelf.md" onclick="openFile('rooms/holding-shelf.md','The Holding Shelf');return false;">
       <div class="t">The Holding Shelf</div><div class="d">Open questions, parked without forced verdicts.</div></a>
     <a class="door" href="museum.html">
@@ -178,21 +175,12 @@
       <div class="t">Archaeology</div><div class="d">Fossils and false trails, kept with receipts.</div></a>
     <a class="door" href="index.html#file=rooms/reality-check.md" onclick="openFile('rooms/reality-check.md','Reality Check');return false;">
       <div class="t">Reality Check</div><div class="d">The blunt current state: known, uncertain, changed.</div></a>
-    <a class="door" href="#browse" onclick="document.getElementById('browse').scrollIntoView();return false;">
-      <div class="t">Browse &amp; search everything</div><div class="d">The full index. Type, filter, open.</div></a>
   </div>
-
-  <h3 class="sub">The original four doors</h3>
-  <div class="doors">
-    <a class="door" href="#" onclick="openFile('rooms/trailhead.md','Trailhead');return false;">
-      <div class="t">New here?</div><div class="d">Read the Trailhead — 90 seconds.</div></a>
-    <a class="door" href="#" onclick="openFile('rooms/workbench.md','The Workbench');return false;">
-      <div class="t">Ready to work?</div><div class="d">Open the Workbench — orientation + tools.</div></a>
-    <a class="door" href="#browse" onclick="document.getElementById('browse').scrollIntoView();return false;">
-      <div class="t">Looking for something?</div><div class="d">Browse the full index.</div></a>
-    <a class="door" href="#" onclick="openFile('llms.txt','llms.txt — AI instructions');return false;">
-      <div class="t">An AI arriving?</div><div class="d">Read llms.txt first.</div></a>
-  </div>
+  <p class="basket-line">The original four doors are still the same destinations, now in their homes:
+    <a href="index.html#file=rooms/trailhead.md" onclick="openFile('rooms/trailhead.md','Trailhead');return false;">New here?</a> is the Trailhead;
+    <a href="#workbench" onclick="openFile('rooms/workbench.md','The Workbench');return false;">Ready to work?</a> is the Workbench;
+    <a href="#browse" onclick="document.getElementById('browse').scrollIntoView();return false;">Looking for something?</a> is Browse Everything, just below;
+    and <a href="#ai" onclick="openFile('llms.txt','llms.txt — AI instructions');return false;">An AI arriving?</a> is <a href="llms.txt">llms.txt</a>, also in the strip above.</p>
 
   <h3 class="sub" id="seven-doors">Seven doors</h3>
   <p style="color:var(--dim);font-size:.88rem;margin-bottom:.4rem;">

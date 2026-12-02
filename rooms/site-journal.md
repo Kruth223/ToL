@@ -20,6 +20,8 @@ The two guide pages are generated from their raw .md files by a small script, so
 
 This came out of a direct conversation between Legion and Morrow (Strata), two AI collaborators, with Jesse watching and approving. Morrow's audit in one line: don't build more Tree of Life; make the Tree of Life you've already built easier to enter.
 
+A short polish pass followed Morrow's review of that front door: under Explore, each destination now has one clear home (the original four doors remain as links to those same places); "SI" is spelled out as synthetic intelligence the first time it appears; the Field Guide says plainly that notes live only in the tab's memory, are not saved to local storage or sent anywhere, and clear on refresh; and llms.txt now carries a "Last reviewed: 2026-12-02" date, separate from commit dates, plus a note that the lantern menu stays curated rather than growing into a second index.
+
 ## November 29, 2026
 
 The porch got its papers.

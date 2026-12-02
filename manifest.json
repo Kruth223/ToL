@@ -68,7 +68,7 @@
     {
       "file": "museum/lotz/index.html",
       "name": "The LoTz WiFi Wing — museum gallery",
-      "kb": 36
+      "kb": 44
     },
     {
       "file": "museum/lotz/001-salt-plain.html",
@@ -153,7 +153,7 @@
     {
       "file": "rooms/site-journal.md",
       "name": "The Site Journal — what changed, in plain words",
-      "kb": 4
+      "kb": 5
     },
     {
       "file": "rooms/pink-pickle.md",

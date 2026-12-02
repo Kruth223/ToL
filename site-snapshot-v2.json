@@ -15,7 +15,7 @@
  "stats": {
   "indexed_items": 73,
   "museum_exhibits": 255,
-  "total_indexed_kb": 13085
+  "total_indexed_kb": 13086
  },
  "supersedes": "site-snapshot-v1.json (hand-written, orientation layer only)",
  "items": [
@@ -406,7 +406,7 @@
    "read_after": [
     "rooms/reality-check.md"
    ],
-   "size_kb": 4,
+   "size_kb": 5,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/rooms/site-journal.md"
   },
