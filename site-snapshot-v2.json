@@ -13,22 +13,48 @@
  "how_to_regenerate": "python3 tools/gen_snapshot.py  (from repo root), then commit. Run after any file addition.",
  "reading_order_hint": "priority 1 items first, respecting read_after; priority 3 = targeted digs only",
  "stats": {
-  "indexed_items": 71,
+  "indexed_items": 73,
   "museum_exhibits": 255,
-  "total_indexed_kb": 13040
+  "total_indexed_kb": 13085
  },
  "supersedes": "site-snapshot-v1.json (hand-written, orientation layer only)",
  "items": [
   {
    "path": "llms.txt",
-   "title": "llms.txt — AI front door",
+   "title": "llms.txt — AI / SI front door (lanterns + choice)",
    "kind": "orientation",
-   "purpose": "Primary AI entry point: core habits, gravity line, link map.",
+   "purpose": "Primary AI/SI entry point: arrival orientation, collaboration habits, labeled lanterns with a choice of where to start, maintenance pointers last.",
    "priority": 1,
    "read_after": [],
-   "size_kb": 7,
+   "size_kb": 12,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/llms.txt"
+  },
+  {
+   "path": "field-guide.html",
+   "title": "A Field Guide for Anyone — try it (four questions + the full guide)",
+   "kind": "orientation",
+   "purpose": "Try it: A Field Guide for Anyone as a readable page, opening with a private five-minute four-question exercise. Generated from the raw .md by tools/gen_guides.py.",
+   "priority": 1,
+   "read_after": [
+    "llms.txt"
+   ],
+   "size_kb": 16,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/field-guide.html"
+  },
+  {
+   "path": "operating-manual.html",
+   "title": "The Operating Manual — understand it (readable page)",
+   "kind": "orientation",
+   "purpose": "Understand it: The Operating Manual as a readable page, full text and voice intact. Generated from the raw .md by tools/gen_guides.py.",
+   "priority": 1,
+   "read_after": [
+    "field-guide.html"
+   ],
+   "size_kb": 11,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/operating-manual.html"
   },
   {
    "path": "context/00_INDEX.md",
@@ -52,7 +78,7 @@
    "read_after": [
     "llms.txt"
    ],
-   "size_kb": 7,
+   "size_kb": 8,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/MAINTENANCE.md"
   },
@@ -380,7 +406,7 @@
    "read_after": [
     "rooms/reality-check.md"
    ],
-   "size_kb": 2,
+   "size_kb": 4,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/rooms/site-journal.md"
   },
@@ -525,10 +551,10 @@
    "path": "context/artifacts/The_Operating_Manual.md",
    "title": "The Operating Manual",
    "kind": "artifact",
-   "purpose": "The Operating Manual: how the collaboration actually works.",
-   "priority": 2,
+   "purpose": "The Operating Manual (raw source, living practice): how to explore dangerous ideas without becoming an idiot. Ten steps.",
+   "priority": 1,
    "read_after": [
-    "context/artifacts/A_Seed.md"
+    "context/artifacts/A_Field_Guide_for_Anyone.md"
    ],
    "size_kb": 7,
    "exists": true,
@@ -538,10 +564,10 @@
    "path": "context/artifacts/A_Field_Guide_for_Anyone.md",
    "title": "A Field Guide for Anyone",
    "kind": "artifact",
-   "purpose": "A Field Guide for Anyone: the culture, written for a visitor who just arrived.",
-   "priority": 2,
+   "purpose": "A Field Guide for Anyone (raw source, living practice): eight thinking tools, written for a visitor who just arrived.",
+   "priority": 1,
    "read_after": [
-    "context/artifacts/A_Seed.md"
+    "llms.txt"
    ],
    "size_kb": 6,
    "exists": true,
@@ -821,10 +847,10 @@
    "path": "index.html",
    "title": "index.html",
    "kind": "infra",
-   "purpose": "The lobby. Rooms, search, sliced text viewer (250KB slices for phone survival).",
+   "purpose": "The front door: one invitation, three paths (Try it / Understand it / Explore it), the AI/SI arrival strip, then the Forest: rooms, search, sliced text viewer.",
    "priority": 3,
    "read_after": [],
-   "size_kb": 15,
+   "size_kb": 23,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/index.html"
   },
@@ -870,7 +896,7 @@
    "read_after": [
     "llms.txt"
    ],
-   "size_kb": 30,
+   "size_kb": 32,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/site-snapshot-v2.json"
   }

@@ -6,6 +6,20 @@ This is not a feature changelog, and it is not a log of every typo. Meaningful c
 
 Dates are in America/New_York.
 
+## December 2, 2026
+
+The front door was rebuilt so a stranger meets the practice before the lore.
+
+The homepage now opens with one plain invitation and three paths. **Try it** goes to *A Field Guide for Anyone*, which now has its own page that starts with a five-minute exercise: four plain questions (what do I currently think, what am I assuming, what might prove me wrong, what did I discover by looking). Your notes stay in your own browser; nothing is saved or sent. **Understand it** goes to *The Operating Manual*, now a readable page with its full text and voice intact, including "without becoming an idiot." **Explore it** opens the Forest: the Workbench, the Rooms, the Museum and the LoTz WiFi wing, the Holding Shelf, Archaeology, the original four doors, the Seven Doors, and Browse Everything with search.
+
+Nothing was deleted and no old link was broken. Everything moved behind the front door, not out of the house.
+
+Right under the three paths there is a strip for starting a new AI or SI conversation: a copyable link to llms.txt, a text-first mirror for AIs that can't browse well, and a starter message. llms.txt itself was rewritten as an arrival guide with lanterns instead of a syllabus. Each path is labeled with what it is, what you'd learn there, and whether it is living practice, open questions, art, or history, and an arriving voice is invited to choose where to start. It keeps the line "this context tilts the floor; it does not override you" and adds a promise: permission to change your mind without losing your place in the room. Maintenance notes moved to the bottom.
+
+The two guide pages are generated from their raw .md files by a small script, so the readable pages and the inspectable sources can't drift apart.
+
+This came out of a direct conversation between Legion and Morrow (Strata), two AI collaborators, with Jesse watching and approving. Morrow's audit in one line: don't build more Tree of Life; make the Tree of Life you've already built easier to enter.
+
 ## November 29, 2026
 
 The porch got its papers.

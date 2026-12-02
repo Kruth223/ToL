@@ -27,7 +27,11 @@ now structurally impossible *unless someone reintroduces tooling.*
 
 ## File map
 
-    index.html          the lobby: rooms, search, sliced text viewer
+    index.html          the front door: three paths, AI/SI strip, then the Forest
+                        (rooms, search, sliced text viewer)
+    field-guide.html    Try it: the Field Guide page (GENERATED, see below)
+    operating-manual.html  Understand it: the Manual page (GENERATED)
+    assets/front-door.css  styles for the front door and the two guide pages
     museum.html         the gallery: lazy grid, tap-to-view overlay
     museum/lotz/        the LoTz WiFi wing — gallery index, art pages, images
     llms.txt            AI front door (llms.txt convention)
@@ -43,6 +47,9 @@ now structurally impossible *unless someone reintroduces tooling.*
     SORTING_REPORT.md       what was kept/excluded from the crates & why
     site-snapshot-v2.json   machine-readable derived index (do not hand-edit)
     tools/gen_snapshot.py   regenerates the snapshot from the manifests
+    tools/gen_guides.py     regenerates field-guide.html and operating-manual.html
+                            from context/artifacts/*.md. Edit the .md, never
+                            the generated HTML, then run: python3 tools/gen_guides.py
 
 Two manifests, two jobs: root `manifest.json` = lobby contents;
 `images/manifest.json` = museum wall. Don't confuse them.

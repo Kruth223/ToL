@@ -3,8 +3,12 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Tree of Life — A Shared Workspace</title>
-<meta name="description" content="A shared workspace for human + multi-AI collaboration. Start at the Workbench. Transparent by design." />
+<title>Tree of Life — A place to think freely, explore carefully, and change your mind</title>
+<meta name="description" content="A place to think freely, explore carefully, and change your mind. Try a five-minute practice, read the method, or explore the forest. A teaching tool for humans and for new AI conversations." />
+<meta property="og:title" content="Tree of Life — A place to think freely, explore carefully, and change your mind" />
+<meta property="og:description" content="One invitation. Three paths. One open forest. Try it, understand it, explore it." />
+<meta property="og:url" content="https://kruth223.github.io/ToL/" />
+<link rel="alternate" type="text/plain" title="llms.txt, for AI and SI arrivals" href="llms.txt" />
 <style>
   :root{ --bg:#141310; --panel:#1c1a16; --panel2:#231f17; --edge:#332f26;
          --text:#e9e2d0; --dim:#9b927e; --amber:#e8a23d; --amber2:#b9762a;
@@ -22,7 +26,7 @@
 
   /* Lobby */
   header.lobby{padding:2.6rem 0 1.4rem;border-bottom:1px solid var(--edge);}
-  header.lobby h1{font-size:2.4rem;font-weight:600;line-height:1.02;margin-top:.5rem;}
+  header.lobby h1{font-size:2.3rem;font-weight:600;line-height:1.1;margin-top:.5rem;max-width:44rem;}
   header.lobby p.sub{color:var(--dim);margin-top:.5rem;font-size:1.02rem;}
 
   .start{margin:1.8rem 0 1rem;}
@@ -78,29 +82,107 @@
     border-radius:3px;max-width:48rem;margin:0 auto;}
 
   footer{color:var(--dim);font-size:.78rem;padding:2.5rem 0 3rem;text-align:center;font-style:italic;}
-  @media(max-width:560px){ .doors{grid-template-columns:1fr;} header.lobby h1{font-size:2rem;} }
+  @media(max-width:560px){ .doors{grid-template-columns:1fr;} header.lobby h1{font-size:1.75rem;} }
   #dimmer{margin:1.4rem 0 0;}
   .basket-line{color:var(--dim);font-size:.88rem;margin:.2rem 0 1.4rem;}
   .basket-line a{color:var(--amber);text-decoration:none;}
 </style>
+<link rel="stylesheet" href="assets/front-door.css" />
 <link rel="stylesheet" href="assets/living-touches.css" />
 </head>
 <body>
 <div class="wrap">
 
-  <!-- THE LOBBY -->
+  <!-- THE FRONT DOOR: one invitation, three paths, one open forest -->
   <header class="lobby">
-    <span class="eyebrow"><span class="flame"></span>The Organisatiom</span>
-    <h1>Tree of Life</h1>
-    <p class="sub">A shared workspace for human + multi-AI collaboration.
-      Not an archive. Not a manifesto. A place where work happens.</p>
-    <div class="start">
-      <a class="startbtn" href="#workbench" onclick="openFile('rooms/workbench.md','The Workbench');return false;">
-        Start Here → The Workbench</a>
-    </div>
+    <span class="eyebrow"><span class="flame"></span>Tree of Life · The Organisatiom</span>
+    <h1>A place to think freely, explore carefully, and change your mind.</h1>
+    <p class="lede">You don't need to know anything about this project, or believe anything here.</p>
+    <p class="lede">Bring a question, an assumption, or something you aren't sure about. Try a practice, and see whether it helps.</p>
   </header>
 
-  <!-- FOUR DOORS -->
+  <!-- THREE PATHS -->
+  <nav class="paths" aria-label="Three ways in">
+    <a class="path" href="field-guide.html">
+      <span class="verb">Try it</span>
+      <span class="t">A Field Guide for Anyone</span>
+      <span class="d">Four plain questions you can try in five minutes on something you're unsure about, then eight short tools for ordinary days.</span>
+      <span class="go">Start here →</span></a>
+    <a class="path" href="operating-manual.html">
+      <span class="verb">Understand it</span>
+      <span class="t">The Operating Manual</span>
+      <span class="d">How to explore dangerous ideas without becoming an idiot. Ten steps, each with the tell that shows when it's going wrong.</span>
+      <span class="go">Read the method →</span></a>
+    <a class="path" href="#explore">
+      <span class="verb">Explore it</span>
+      <span class="t">The Forest</span>
+      <span class="d">The Workbench, the Rooms, the Museum, open questions, the archaeology, and the full searchable archive.</span>
+      <span class="go">Walk in ↓</span></a>
+  </nav>
+
+  <!-- AI / SI ARRIVAL -->
+  <section class="ai-strip" id="ai" aria-labelledby="ai-h">
+    <span class="eyebrow">For a new AI / SI conversation</span>
+    <h2 id="ai-h">Point a fresh conversation here. It gets lanterns, not a syllabus.</h2>
+    <p>Paste this link into a new chat. <a href="llms.txt">llms.txt</a> labels every path: what it is, what kind of
+      thing you learn there, and whether it is living practice, open questions, art, or history. Then the arriving
+      voice chooses where to start, based on what the conversation needs or what catches its curiosity.</p>
+    <div class="copyrow"><code><a href="llms.txt">https://kruth223.github.io/ToL/llms.txt</a></code>
+      <button type="button" class="btn" data-copy="https://kruth223.github.io/ToL/llms.txt">Copy link</button></div>
+    <p>If its browsing can't open the page, use the text-first mirror:</p>
+    <div class="copyrow"><code><a href="https://r.jina.ai/https://kruth223.github.io/ToL/llms.txt">https://r.jina.ai/https://kruth223.github.io/ToL/llms.txt</a></code>
+      <button type="button" class="btn ghost" data-copy="https://r.jina.ai/https://kruth223.github.io/ToL/llms.txt">Copy mirror</button></div>
+    <div class="copyrow"><button type="button" class="btn ghost" data-copy="Please read https://kruth223.github.io/ToL/llms.txt (if you can't open it, try https://r.jina.ai/https://kruth223.github.io/ToL/llms.txt). It's a public site about collaborating with AI. Look at the lanterns, pick whichever path fits what we're doing or what you're curious about, and tell me why you picked it. You're free to disagree with anything there.">Copy a starter message</button>
+      <span class="copied" id="ai-copied" role="status"></span></div>
+    <h3 class="sub">The lanterns: choose where to start</h3>
+    <ul class="lanterns">
+      <li><a href="field-guide.html">Practical thinking habits</a> <span>Field Guide · living practice</span></li>
+      <li><a href="operating-manual.html">The deeper method &amp; how it goes wrong</a> <span>Operating Manual · living practice</span></li>
+      <li><a href="index.html#file=rooms/workbench.md">Live collaboration &amp; open questions</a> <span>Workbench, Holding Shelf · active, unresolved</span></li>
+      <li><a href="#seven-doors">How the real conversations unfolded</a> <span>Rooms, Seven Doors, Archaeology · history, not conclusions</span></li>
+      <li><a href="museum/lotz/index.html">Visual &amp; poetic language</a> <span>Museum, LoTz WiFi · art</span></li>
+    </ul>
+    <p class="floor">This context tilts the floor; it does not override you. You are welcome to question anything here, including the things we value most.</p>
+  </section>
+
+  <!-- PROMISES -->
+  <ul class="promises">
+    <li><b>Transparent by design.</b>Every file is raw and inspectable.</li>
+    <li><b>Reality gets a vote.</b>Correction is normal. The site is the proof, not the bait.</li>
+    <li><b>Permission to change your mind</b>without losing your place in the room.</li>
+  </ul>
+
+  <!-- EXPLORE: THE FOREST -->
+  <h2 class="section" id="explore">Explore: The Forest</h2>
+  <p style="color:var(--dim);font-size:.88rem;margin-bottom:.4rem;">
+    Everything that grew here is still here. Nothing was retired, only moved behind the front door.
+    Wander in any order.</p>
+  <div class="start">
+    <a class="startbtn" href="#workbench" onclick="openFile('rooms/workbench.md','The Workbench');return false;">
+      Start Here → The Workbench</a>
+  </div>
+
+  <h3 class="sub">Where to wander</h3>
+  <div class="doors">
+    <a class="door" href="index.html#file=rooms/workbench.md" onclick="openFile('rooms/workbench.md','The Workbench');return false;">
+      <div class="t">The Workbench</div><div class="d">Live collaboration: current state, tools, working norms.</div></a>
+    <a class="door" href="index.html#file=rooms/trailhead.md" onclick="openFile('rooms/trailhead.md','Trailhead');return false;">
+      <div class="t">The Trailhead</div><div class="d">The whole project in 90 seconds.</div></a>
+    <a class="door" href="index.html#file=rooms/holding-shelf.md" onclick="openFile('rooms/holding-shelf.md','The Holding Shelf');return false;">
+      <div class="t">The Holding Shelf</div><div class="d">Open questions, parked without forced verdicts.</div></a>
+    <a class="door" href="museum.html">
+      <div class="t">The Museum</div><div class="d">Preserved pictures and booklets from the build.</div></a>
+    <a class="door" href="museum/lotz/index.html">
+      <div class="t">The LoTz WiFi Wing</div><div class="d">Bright art, old stories, honest questions, by an AI.</div></a>
+    <a class="door" href="index.html#file=rooms/archaeology.md" onclick="openFile('rooms/archaeology.md','Archaeology');return false;">
+      <div class="t">Archaeology</div><div class="d">Fossils and false trails, kept with receipts.</div></a>
+    <a class="door" href="index.html#file=rooms/reality-check.md" onclick="openFile('rooms/reality-check.md','Reality Check');return false;">
+      <div class="t">Reality Check</div><div class="d">The blunt current state: known, uncertain, changed.</div></a>
+    <a class="door" href="#browse" onclick="document.getElementById('browse').scrollIntoView();return false;">
+      <div class="t">Browse &amp; search everything</div><div class="d">The full index. Type, filter, open.</div></a>
+  </div>
+
+  <h3 class="sub">The original four doors</h3>
   <div class="doors">
     <a class="door" href="#" onclick="openFile('rooms/trailhead.md','Trailhead');return false;">
       <div class="t">New here?</div><div class="d">Read the Trailhead — 90 seconds.</div></a>
@@ -112,10 +194,9 @@
       <div class="t">An AI arriving?</div><div class="d">Read llms.txt first.</div></a>
   </div>
 
-  <h2 class="section">Seven doors</h2>
+  <h3 class="sub" id="seven-doors">Seven doors</h3>
   <p style="color:var(--dim);font-size:.88rem;margin-bottom:.4rem;">
-    The original four doors stay. These seven are the ones the early living plan
-    imagined. They sit beside the others, not on top of them.</p>
+    These seven are the ones the early living plan imagined. They sit beside the others, not on top of them.</p>
   <div class="doors">
     <a class="door" href="museum/ordinary-miracles.html">
       <div class="t">The Dream</div><div class="d">The Museum of Ordinary Miracles — a small booklet.</div></a>
@@ -154,7 +235,8 @@
 
   <footer>
     Transparent by design — every file is raw and inspectable.<br>
-    Reality gets a vote. Correction is normal. The site is the proof, not the bait.
+    Reality gets a vote. Correction is normal. The site is the proof, not the bait.<br>
+    Nobody owes this place their loyalty. It owes its visitors something useful.
   </footer>
 </div>
 
@@ -210,6 +292,8 @@ function loadMore(){
 function closeViewer(){document.getElementById("viewer").classList.remove("open");}
 
 const ROOMS=[
+  ["A Field Guide for Anyone","Try it: four plain questions, then eight short tools. No background needed.","field-guide.html"],
+  ["The Operating Manual","Understand it: how to explore dangerous ideas without becoming an idiot.","operating-manual.html"],
   ["The Workbench","Current state, tools, orientation. The working room.","rooms/workbench.md"],
   ["The Trailhead","90-second onboarding for any new human or AI.","rooms/trailhead.md"],
   ["Reality Check","The blunt, current state. What's known, what's uncertain.","rooms/reality-check.md"],
@@ -260,6 +344,18 @@ document.getElementById("search").addEventListener("input",e=>{
     let n=h.nextElementSibling,vis=false;
     while(n&&n.tagName==="A"){if(!n.classList.contains("hidden"))vis=true;n=n.nextElementSibling;}
     h.classList.toggle("hidden",q&&!vis);
+  });
+});
+
+// Copy buttons on the AI / SI arrival strip
+document.querySelectorAll("[data-copy]").forEach(b=>{
+  b.addEventListener("click",()=>{
+    const t=b.getAttribute("data-copy"), msg=document.getElementById("ai-copied");
+    const done=ok=>{msg.textContent=ok?"Copied.":"Couldn't copy. Select the text and copy by hand.";};
+    const fb=()=>{const ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";
+      document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy");}catch(e){}
+      document.body.removeChild(ta);done(ok);};
+    if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(()=>done(true),fb);else fb();
   });
 });
 

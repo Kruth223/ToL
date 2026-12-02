@@ -2,8 +2,18 @@
   "root": [
     {
       "file": "llms.txt",
-      "name": "llms.txt — AI front door",
-      "kb": 7
+      "name": "llms.txt — AI / SI front door (lanterns + choice)",
+      "kb": 12
+    },
+    {
+      "file": "field-guide.html",
+      "name": "A Field Guide for Anyone — try it (four questions + the full guide)",
+      "kb": 16
+    },
+    {
+      "file": "operating-manual.html",
+      "name": "The Operating Manual — understand it (readable page)",
+      "kb": 11
     },
     {
       "file": "context/00_INDEX.md",
@@ -13,7 +23,7 @@
     {
       "file": "MAINTENANCE.md",
       "name": "Maintenance — how the site works & how to feed it",
-      "kb": 7
+      "kb": 8
     },
     {
       "file": "rooms/workbench.md",
@@ -143,7 +153,7 @@
     {
       "file": "rooms/site-journal.md",
       "name": "The Site Journal — what changed, in plain words",
-      "kb": 2
+      "kb": 4
     },
     {
       "file": "rooms/pink-pickle.md",

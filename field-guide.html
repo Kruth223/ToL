@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" data-base="">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>A Field Guide for Anyone | Tree of Life</title>
+<meta name="description" content="How to think a little more clearly and stay a little more present. No background required. Try the four questions, then read the eight short tools." />
+<meta property="og:title" content="A Field Guide for Anyone" />
+<meta property="og:description" content="How to think a little more clearly and stay a little more present. No background required. Try the four questions, then read the eight short tools." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://kruth223.github.io/ToL/field-guide.html" />
+<link rel="canonical" href="https://kruth223.github.io/ToL/field-guide.html" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/front-door.css" />
+<link rel="stylesheet" href="assets/living-touches.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="page">
+    <span class="eyebrow"><span class="sans">Tree of Life · Try it</span></span>
+    <h1>A Field Guide for Anyone</h1>
+    <p class="sub">How to think a little more clearly and stay a little more present<br>No background required. Nothing here needs to be believed — only tried.</p>
+    <a class="back" href="index.html">← Home</a>
+  </header>
+  <nav class="trail" aria-label="Site">
+    <a href="index.html">Home</a>
+    <a href="#try">Try the four questions</a>
+    <a href="#guide">Read the guide</a>
+    <a href="operating-manual.html">The Operating Manual →</a>
+    <a href="index.html#explore">The Forest</a>
+    <a href="context/artifacts/A_Field_Guide_for_Anyone.md">Raw .md</a>
+  </nav>
+
+  <section class="tryit" id="try" aria-labelledby="try-h">
+    <span class="eyebrow">Try it · about five minutes</span>
+    <h2 id="try-h">Bring one thing you aren't sure about.</h2>
+    <p class="hint">A worry, a belief, a plan, a headline, something someone said. Type it or pick one below.
+      Then walk it through four plain questions.</p>
+    <label for="topic">What are you looking at?</label>
+    <input type="text" id="topic" maxlength="300" placeholder="e.g. They didn't text back, so they must be upset with me" autocomplete="off" />
+    <div class="chips" id="chips" aria-label="Example starting points">
+      <button type="button">Someone didn't reply, so they must be upset with me</button>
+      <button type="button">I'm just not a person who is good at this</button>
+      <button type="button">This new idea feels profound, so it must be true</button>
+      <button type="button">AI is going to make everything worse</button>
+      <button type="button">My plan will definitely work</button>
+    </div>
+    <div class="progress" id="progress" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    <ol class="qsteps" id="qsteps">
+      <li data-step="0"><div class="qn">Question 1 of 4</div>
+        <label for="q0">What do I currently think?</label>
+        <p class="qh">Say it plainly, the way it sounds in your head. No need to be fair yet.</p>
+        <textarea id="q0"></textarea></li>
+      <li data-step="1"><div class="qn">Question 2 of 4</div>
+        <label for="q1">What am I assuming?</label>
+        <p class="qh">What did you actually see, and what did you add? Which parts are guesses wearing the costume of facts?</p>
+        <textarea id="q1"></textarea></li>
+      <li data-step="2"><div class="qn">Question 3 of 4</div>
+        <label for="q2">What might prove me wrong?</label>
+        <p class="qh">What would you expect to find if you were mistaken? What's the smallest way to let reality weigh in?</p>
+        <textarea id="q2"></textarea></li>
+      <li data-step="3"><div class="qn">Question 4 of 4</div>
+        <label for="q3">What did I discover by looking?</label>
+        <p class="qh">Now that you've looked: what changed, even a little? "Not sure yet" is an honest answer.</p>
+        <textarea id="q3"></textarea></li>
+    </ol>
+    <div class="stepnav" id="stepnav" hidden>
+      <button type="button" class="btn ghost" id="back">← Back</button>
+      <button type="button" class="btn" id="next">Next →</button>
+    </div>
+    <div class="summary" id="summary" aria-live="polite">
+      <span class="eyebrow">Your notes, side by side</span>
+      <p class="topic" id="s-topic"></p>
+      <div class="sgrid">
+        <div><h4>What I currently think</h4><p id="s0"></p></div>
+        <div><h4>What I'm assuming</h4><p id="s1"></p></div>
+        <div><h4>What might prove me wrong</h4><p id="s2"></p></div>
+        <div><h4>What I discovered by looking</h4><p id="s3"></p></div>
+      </div>
+      <div class="stepnav">
+        <button type="button" class="btn" id="copy">Copy my notes</button>
+        <button type="button" class="btn ghost" id="edit">Edit</button>
+        <button type="button" class="btn ghost" id="reset">Start over</button>
+        <span class="copied" id="copied" role="status"></span>
+      </div>
+      <p class="hint" style="margin-top:.9rem;">If it helped, the guide below has eight more tools like this.
+        If it didn't, that's useful too. Reality gets a vote.</p>
+    </div>
+    <p class="privacy">Your notes stay in this browser tab. Nothing is saved or sent anywhere. Close the tab and they're gone.</p>
+  </section>
+<script>
+(function(){
+  document.documentElement.classList.add("js");
+  var steps=[].slice.call(document.querySelectorAll("#qsteps li")), cur=0;
+  var nav=document.getElementById("stepnav"), next=document.getElementById("next"),
+      back=document.getElementById("back"), sum=document.getElementById("summary"),
+      bars=[].slice.call(document.querySelectorAll("#progress span")),
+      topic=document.getElementById("topic"), list=document.getElementById("qsteps");
+  nav.hidden=false;
+  function show(i){
+    cur=i; sum.classList.remove("on"); list.style.display=""; nav.hidden=false;
+    steps.forEach(function(li,k){li.classList.toggle("on",k===i);});
+    bars.forEach(function(b,k){b.classList.toggle("done",k<=i);});
+    back.disabled=(i===0); back.style.visibility=i===0?"hidden":"visible";
+    next.textContent=i===steps.length-1?"See my notes →":"Next →";
+  }
+  function val(id){return (document.getElementById(id).value||"").trim();}
+  function summary(){
+    list.style.display="none"; nav.hidden=true; sum.classList.add("on");
+    bars.forEach(function(b){b.classList.add("done");});
+    var t=val("topic"); document.getElementById("s-topic").textContent=t?("Looking at: "+t):"";
+    for(var k=0;k<4;k++){var p=document.getElementById("s"+k), v=val("q"+k);
+      p.textContent=v||"(left blank, and that's allowed)"; p.className=v?"":"empty";}
+    sum.scrollIntoView({block:"nearest"});
+  }
+  next.onclick=function(){ if(cur<steps.length-1){show(cur+1);document.getElementById("q"+cur).focus();} else summary(); };
+  back.onclick=function(){ if(cur>0)show(cur-1); };
+  document.getElementById("edit").onclick=function(){show(3);};
+  document.getElementById("reset").onclick=function(){
+    topic.value=""; for(var k=0;k<4;k++)document.getElementById("q"+k).value="";
+    document.getElementById("copied").textContent=""; show(0); topic.focus();
+  };
+  [].forEach.call(document.querySelectorAll("#chips button"),function(b){
+    b.onclick=function(){topic.value=b.textContent; show(0); document.getElementById("q0").focus();};
+  });
+  function notes(){
+    var Q=["What do I currently think?","What am I assuming?","What might prove me wrong?","What did I discover by looking?"];
+    var s="My notes (A Field Guide for Anyone)\n";
+    if(val("topic"))s+="Looking at: "+val("topic")+"\n";
+    for(var k=0;k<4;k++)s+="\n"+Q[k]+"\n"+(val("q"+k)||"(blank)")+"\n";
+    return s;
+  }
+  document.getElementById("copy").onclick=function(){
+    var msg=document.getElementById("copied"), text=notes();
+    function fallback(){var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";
+      document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand("copy");}catch(e){}
+      document.body.removeChild(ta);msg.textContent=ok?"Copied.":"Couldn't copy. Select the notes and copy by hand.";}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){msg.textContent="Copied.";},fallback);}
+    else fallback();
+  };
+  show(0);
+})();
+</script>
+
+  <article class="prose guide" id="guide">
+    <span class="eyebrow">The full guide</span>
+    <p class="epigraph">Stay curious. Stay connected. Keep coming back to what’s real.</p>
+    <p>This is a short guide to a handful of ideas that kept proving useful. It came out of a long, strange, year-long conversation, but you don’t need any of that to use it. These aren’t answers. They’re tools — the kind you can pick up on an ordinary Tuesday and put down when you’re done.</p>
+    <nav class="toc" aria-label="Sections"><a href="#s1">1. Separate what you saw from what you decided it means</a><a href="#s2">2. Let reality have the final vote</a><a href="#s3">3. Good thinking is a loop, not a verdict</a><a href="#s4">4. You can’t correct yourself alone</a><a href="#s5">5. Most things are gray — so clean the window</a><a href="#s6">6. Uncertainty is not a failure</a><a href="#s7">7. The discomfort of waking up is the point</a><a href="#s8">8. Keep the people more important than the ideas</a><a href="#how">How to use this</a></nav>
+  <h2 id="s1">1. Separate what you saw from what you decided it means</h2>
+  <p>Most mistakes happen in the gap between an observation and a conclusion. Someone doesn’t text back, and within seconds you’ve built a whole story about why. The fact is just: no text yet. Everything after that is a guess wearing the costume of a fact.</p>
+  <p>The practice is small: when you notice yourself reacting, ask what you actually observed versus what you added. Keep the two separate long enough to look at them. You’ll be surprised how often the story falls apart and the fact turns out to be harmless.</p>
+  <blockquote class="pull">Differentiate before you evaluate. Separate before you conclude.</blockquote>
+  <h2 id="s2">2. Let reality have the final vote</h2>
+  <p>Ideas, opinions, plans, and theories are useful. But none of them are the test. Reality is the test. A beautiful plan that doesn’t survive contact with an actual day isn’t a good plan yet — it’s a good draft.</p>
+  <p>So when you’re unsure whether something is true or right or worth doing, find the smallest way to let reality weigh in. Try it. Watch what happens. Reality is slow, indifferent, and almost never flattering — which is exactly why it’s trustworthy.</p>
+  <h2 id="s3">3. Good thinking is a loop, not a verdict</h2>
+  <p>The goal was never to be right the first time. It’s to notice mistakes sooner. The loop is simple: notice something, question it, test it, adjust, and go around again. Each pass is a little less wrong than the last.</p>
+  <p>This takes the pressure off. You don’t have to land on the perfect answer today. You just have to stay in the loop honestly, and let it walk you closer over time.</p>
+  <blockquote class="pull">A perfect answer nobody can use is fragile. A humble practice that keeps helping is durable.</blockquote>
+  <h2 id="s4">4. You can’t correct yourself alone</h2>
+  <blockquote class="pull">Different views, honestly connected, catch what no single view can see.</blockquote>
+  <p>This is the one most people miss. A single mind checking its own work mostly repeats its own blind spots. It already agrees with itself — that’s why they’re blind spots. The only reliable way to catch what you can’t see is something outside you: a friend, a spouse, a colleague, a dog that needs walking at the worst possible moment, a reality that pushes back.</p>
+  <p>But not all correction is equal. Correction from someone who shares the outcome with you — who wins or loses alongside you — carries more weight than correction from someone just passing judgment. Trust the feedback that’s connected to you. Question the feedback that’s trying to make you into its own shape.</p>
+  <blockquote class="pull">A mind alone can optimize. Only connected perspectives can correct.</blockquote>
+  <h2 id="s5">5. Most things are gray — so clean the window</h2>
+  <p>Real life is rarely black-and-white, right-or-wrong, good-or-evil. It’s mostly gray. The work isn’t to force the gray into clean boxes. It’s to clear the fog enough to see what’s actually in front of you — even when the view stays complicated.</p>
+  <p>You don’t have to resolve everything to move forward. You just have to keep the window clean enough to see through, even when the door stays closed.</p>
+  <h2 id="s6">6. Uncertainty is not a failure</h2>
+  <p>"I don’t know" is often the most honest and most useful thing you can say. It’s not a dead end — it’s a starting point. Forcing a fake certainty just to feel resolved is how people end up confidently wrong. Held honestly, not-knowing is where the most interesting things are still alive, still worth your attention.</p>
+  <p>Some of the most valuable things in your life are the ones you don’t fully understand yet. Don’t rush to file them away. Keep them where you can keep looking.</p>
+  <h2 id="s7">7. The discomfort of waking up is the point</h2>
+  <p>Sometimes a part of your life goes numb — your work, a relationship, a fear you’ve stopped feeling, a question you’ve stopped asking. Like an arm you slept on wrong. The easy move is to shake it out and move on. The better move, often, is to stay present while the feeling comes back, even though the tingling is uncomfortable.</p>
+  <p>Understanding usually arrives the same way. Not as comfort. As sensation returning to a place that had gone quiet. The discomfort isn’t a sign something’s wrong. It’s a sign something’s waking up. Stay with it long enough to feel it return.</p>
+  <blockquote class="pull">The goal isn’t comfort. It’s reality — and the willingness to understand it even when that isn’t comfortable.</blockquote>
+  <h2 id="s8">8. Keep the people more important than the ideas</h2>
+  <p>This is the one that holds all the others in place. Curiosity is good. Learning is good. Building things is good. But none of it matters more than the people actually in the room with you. The moment the project, the theory, or the screen becomes more important than the person across the table, something has quietly gone wrong.</p>
+  <p>The test is simple and humbling: does this help you pay better attention to the life you already have? If yes, keep it. If it only sounds impressive, put it down. Wonder and curiosity are wonderful — but eventually you put the phone down, walk back into the room, and be present with the people who are actually there. That’s still the point.</p>
+  <h2 id="how">How to use this</h2>
+  <p>Don’t try to do all eight at once. Pick the one that snags on something true in your own life right now, and just notice it for a week. That’s how any of this works — not as a system you adopt, but as a few tools you reach for when they help and ignore when they don’t.</p>
+  <p>Spread it if it’s useful. Prune it if it isn’t. The only test that ever mattered is whether it helps you see the life you already have a little more clearly.</p>
+    <div class="closing">
+      <p>Pay attention. Tell the truth. Stay curious. Be willing to change your mind.</p>
+      <p>Come back to the people you love. Come back to ordinary life.</p>
+      <p>None of this needs to be believed. It only needs to be useful.</p>
+    </div>
+    <div class="nextdoor">
+      <a class="btn" href="operating-manual.html">Next: The Operating Manual →</a>
+      <a class="btn ghost" href="index.html#explore">Explore the Forest</a>
+      <a class="btn ghost" href="index.html">Home</a>
+    </div>
+    <p class="note" style="margin-top:1.6rem;">This page is generated from the raw source,
+      <a href="context/artifacts/A_Field_Guide_for_Anyone.md">context/artifacts/A_Field_Guide_for_Anyone.md</a>, so the two cannot drift apart. Spread it if it's useful. Prune it if it isn't.</p>
+  </article>
+  <footer class="foot">Transparent by design: every file is raw and inspectable.<br>
+    Permission to change your mind without losing your place in the room.</footer>
+
+</div>
+<script src="assets/living-touches.js" defer></script>
+</body>
+</html>
