@@ -1,6 +1,6 @@
 {
  "snapshot_schema": "site-snapshot-v2",
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "generated_by": "tools/gen_snapshot.py (derived from manifests; do not hand-edit this JSON)",
  "site": "https://kruth223.github.io/ToL/",
  "description": "Machine-readable index of the Tree of Life / Organisatiom site, derived from the site's own manifests at generation time.",
@@ -15,7 +15,7 @@
  "stats": {
   "indexed_items": 73,
   "museum_exhibits": 255,
-  "total_indexed_kb": 13089
+  "total_indexed_kb": 13090
  },
  "supersedes": "site-snapshot-v1.json (hand-written, orientation layer only)",
  "items": [
@@ -187,7 +187,7 @@
    "read_after": [
     "museum.html"
    ],
-   "size_kb": 47,
+   "size_kb": 48,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/museum/lotz/index.html"
   },
