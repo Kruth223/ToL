@@ -15,7 +15,7 @@
  "stats": {
   "indexed_items": 73,
   "museum_exhibits": 255,
-  "total_indexed_kb": 13095
+  "total_indexed_kb": 13096
  },
  "supersedes": "site-snapshot-v1.json (hand-written, orientation layer only)",
  "items": [
@@ -187,7 +187,7 @@
    "read_after": [
     "museum.html"
    ],
-   "size_kb": 53,
+   "size_kb": 54,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/museum/lotz/index.html"
   },
