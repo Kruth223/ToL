@@ -38,6 +38,7 @@ the project is:
 - **[Emotional Calibration Notes](context/artifacts/Emotional_Calibration_Notes.txt)** — navigation, now at v2.4 (assisted adaptation, conversational gravity, fear-as-phase, and more).
 - **[A Seed](context/artifacts/A_Seed.md)**, **[The Dream](context/artifacts/The_Dream.md)**, **[The Living Room charter](context/artifacts/The_Living_Room.md)**, and the **[Constitution](rooms/constitution.md)** — the porch papers.
 - **[The Operating Manual](context/artifacts/The_Operating_Manual.md)**, **[A Field Guide for Anyone](context/artifacts/A_Field_Guide_for_Anyone.md)**, and **[The Fountain](context/artifacts/The_Fountain.md)** — the workshop set.
+- **[The Garden, The Devil, and The Timer](garden-devil-timer.html)** ([raw](context/artifacts/The_Garden_The_Devil_and_The_Timer.md)) — a conversation between Jesse and DeepSeek, edited by Legion, about fear, free will, Babel, and the Watchers. An investigation, not a verdict.
 - The Living Plan is not hosted as a full prose specification. Its public face is the [v8 poster](museum/founding/living-plan-v8.html) in the museum.
 
 ### /conversations — where the ideas were actually built (the raw thinking, scrubbed)

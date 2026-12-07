@@ -16,6 +16,11 @@
       "kb": 11
     },
     {
+      "file": "garden-devil-timer.html",
+      "name": "The Garden, The Devil, and The Timer — a conversation, edited for sharing",
+      "kb": 16
+    },
+    {
       "file": "context/00_INDEX.md",
       "name": "00 INDEX — read me first",
       "kb": 3
@@ -261,6 +266,11 @@
       "file": "context/artifacts/The_Bible_as_Map.txt",
       "name": "The Bible as a Map — Job, translation, fear as a tool",
       "kb": 11
+    },
+    {
+      "file": "context/artifacts/The_Garden_The_Devil_and_The_Timer.md",
+      "name": "The Garden, The Devil, and The Timer — conversation with DeepSeek, edited by Legion",
+      "kb": 10
     },
     {
       "file": "context/artifacts/The_Inspectability_Framework.txt",

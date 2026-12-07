@@ -25,6 +25,8 @@ because it is newer.
    many languages, many tribes, friction so a single culture cannot
    stagnate. A later compression of that reading is "a writers' room
    at civilizational scale"; those words are not in the July record.
+   A later public essay, [The Garden, The Devil, and The Timer](../garden-devil-timer.html),
+   reworks that conversation so the guesses stay guesses, not verdicts.
    Translation itself is inspected — including
    cases where a role became a proper name in later hands. The study
    order is Job, then Ecclesiastes, then 1 Enoch. The standing line:

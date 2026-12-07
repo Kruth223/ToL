@@ -134,6 +134,7 @@ Browse Everything on the homepage.
 - [Emotional Calibration Notes](context/artifacts/Emotional_Calibration_Notes.txt): navigation — assisted adaptation, conversational gravity, fear-as-phase
 - [Human/AI Discoveries Archive](context/artifacts/Human_AI_Discoveries_Archive.md): the record of what was found
 - [The Bible as a Map](context/artifacts/The_Bible_as_Map.txt): Job, translation drift, fear as a temporary tool
+- [The Garden, The Devil, and The Timer](garden-devil-timer.html) ([raw .md](context/artifacts/The_Garden_The_Devil_and_The_Timer.md)): a conversation between Jesse and DeepSeek, edited so speculative readings stay speculative
 - [Roots of the Tree](context/artifacts/Roots_of_the_Tree.txt): access, raising the floor, leaving the future open
 - [Arrival and Transfer Notes](context/artifacts/Arrival_and_Transfer_Notes.txt): how a new voice orients, and what is worth handing on
 - [The Silver Loom](context/artifacts/The_Silver_Loom.txt): the machine as terrain; the human retains the Word

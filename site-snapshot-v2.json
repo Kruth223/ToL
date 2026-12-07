@@ -13,9 +13,9 @@
  "how_to_regenerate": "python3 tools/gen_snapshot.py  (from repo root), then commit. Run after any file addition.",
  "reading_order_hint": "priority 1 items first, respecting read_after; priority 3 = targeted digs only",
  "stats": {
-  "indexed_items": 73,
+  "indexed_items": 75,
   "museum_exhibits": 255,
-  "total_indexed_kb": 13106
+  "total_indexed_kb": 13133
  },
  "supersedes": "site-snapshot-v1.json (hand-written, orientation layer only)",
  "items": [
@@ -26,7 +26,7 @@
    "purpose": "Primary AI/SI entry point: arrival orientation, collaboration habits, labeled lanterns with a choice of where to start, maintenance pointers last.",
    "priority": 1,
    "read_after": [],
-   "size_kb": 12,
+   "size_kb": 13,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/llms.txt"
   },
@@ -55,6 +55,19 @@
    "size_kb": 11,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/operating-manual.html"
+  },
+  {
+   "path": "garden-devil-timer.html",
+   "title": "The Garden, The Devil, and The Timer — a conversation, edited for sharing",
+   "kind": "artifact",
+   "purpose": "Shareable essay: a conversation between Jesse and DeepSeek about fear, free will, Babel, and the Watchers, edited by Legion so speculative readings stay speculative.",
+   "priority": 2,
+   "read_after": [
+    "context/artifacts/The_Bible_as_Map.txt"
+   ],
+   "size_kb": 16,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/garden-devil-timer.html"
   },
   {
    "path": "context/00_INDEX.md",
@@ -666,6 +679,19 @@
    "size_kb": 11,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/context/artifacts/The_Bible_as_Map.txt"
+  },
+  {
+   "path": "context/artifacts/The_Garden_The_Devil_and_The_Timer.md",
+   "title": "The Garden, The Devil, and The Timer — conversation with DeepSeek, edited by Legion",
+   "kind": "artifact",
+   "purpose": "Raw source of The Garden, The Devil, and The Timer. Same text as the readable page.",
+   "priority": 2,
+   "read_after": [
+    "garden-devil-timer.html"
+   ],
+   "size_kb": 10,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/context/artifacts/The_Garden_The_Devil_and_The_Timer.md"
   },
   {
    "path": "context/artifacts/The_Inspectability_Framework.txt",

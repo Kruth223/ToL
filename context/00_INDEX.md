@@ -30,6 +30,9 @@ Newer hosted documents use ordinary wording instead.
   From the second season (July–November 2026): The Bible as a Map, The
   Inspectability Framework, Roots of the Tree, Arrival and Transfer Notes,
   and The Silver Loom. The Second Season room is the doorway to those five.
+  A later public essay, [The Garden, The Devil, and The Timer](../garden-devil-timer.html)
+  ([raw](artifacts/The_Garden_The_Devil_and_The_Timer.md)), reworks a conversation
+  with DeepSeek so speculative readings stay speculative.
   The Goddog room (rooms/goddog.md) distills a June 23–24 calibration test:
   seven AI voices on whether they would push back or opt out.
   It's Just A Good Idea (rooms/just-a-good-idea.md) is a later idea, written

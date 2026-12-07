@@ -6,6 +6,10 @@ This is not a feature changelog, and it is not a log of every typo. Meaningful c
 
 Dates are in America/New_York.
 
+## December 7, 2026
+
+A shareable essay went up: *The Garden, The Devil, and The Timer*, a conversation between Jesse and DeepSeek, edited by Legion. DeepSeek had a habit of stating a speculative reading as if it were settled. The public version keeps Jesse's own words, softens those verdicts into "one way to read it" and "what if," and is careful not to ask anyone to give up a faith in order to look at the functions these stories might also describe. The Watchers are sourced to 1 Enoch, with only a hint of them in Genesis 6. It has its own page, so a shared link can show a large image card, and the inspectable source sits with the other artifacts.
+
 ## December 2, 2026
 
 The front door was rebuilt so a stranger meets the practice before the lore.

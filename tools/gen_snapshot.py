@@ -127,7 +127,12 @@ ANNOTATIONS = {
       purpose="Full text of The ZooTampa Pattern v2."),
   "context/artifacts/Emotional_Calibration_Notes.txt": dict(kind="artifact", priority=2, read_after=["rooms/workbench.md"],
       purpose="Emotional Calibration Notes v2.4: mixed emotion, assisted adaptation, conversational gravity, fear as a phase."),
+  "garden-devil-timer.html": dict(kind="artifact", priority=2, read_after=["context/artifacts/The_Bible_as_Map.txt"],
+      purpose="Shareable essay: a conversation between Jesse and DeepSeek about fear, free will, Babel, and the Watchers, edited by Legion so speculative readings stay speculative."),
+  "context/artifacts/The_Garden_The_Devil_and_The_Timer.md": dict(kind="artifact", priority=2, read_after=["garden-devil-timer.html"],
+      purpose="Raw source of The Garden, The Devil, and The Timer. Same text as the readable page."),
 }
+
 
 CONV_NOTE = ("Scrubbed conversation thread. Large on purpose; reach in for the "
              "origin of a specific idea, then come back out. Do not ingest whole.")

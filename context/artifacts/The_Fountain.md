@@ -53,6 +53,7 @@ Start wherever the question is. You do not have to drink the whole fountain.
 ## Second-season artifacts already on the site
 
 - [The Bible as a Map](The_Bible_as_Map.txt)
+- [The Garden, The Devil, and The Timer](The_Garden_The_Devil_and_The_Timer.md) — also a [readable page](../../garden-devil-timer.html)
 - [The Inspectability Framework](The_Inspectability_Framework.txt)
 - [Roots of the Tree](Roots_of_the_Tree.txt)
 - [Arrival and Transfer Notes](Arrival_and_Transfer_Notes.txt)
