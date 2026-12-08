@@ -15,7 +15,7 @@
  "stats": {
   "indexed_items": 76,
   "museum_exhibits": 255,
-  "total_indexed_kb": 13148
+  "total_indexed_kb": 13150
  },
  "supersedes": "site-snapshot-v1.json (hand-written, orientation layer only)",
  "items": [
@@ -78,7 +78,7 @@
    "read_after": [
     "operating-manual.html"
    ],
-   "size_kb": 12,
+   "size_kb": 13,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/shelf-method.html"
   },
@@ -213,7 +213,7 @@
    "read_after": [
     "museum.html"
    ],
-   "size_kb": 65,
+   "size_kb": 66,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/museum/lotz/index.html"
   },
