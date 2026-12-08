@@ -125,6 +125,7 @@ Browse Everything on the homepage.
 ### Living practice
 - [A Field Guide for Anyone](field-guide.html) ([raw .md](context/artifacts/A_Field_Guide_for_Anyone.md)): eight tools, no background needed
 - [The Operating Manual](operating-manual.html) ([raw .md](context/artifacts/The_Operating_Manual.md)): ten steps for dangerous ideas
+- [The Shelf Method](shelf-method.html): a process by Jesse, written up by Legion — shelve a long thread into detailed notes, start fresh from them, check what survived, repeat
 - [A Seed](context/artifacts/A_Seed.md): ten things that kept turning out to be true
 
 ### Distilled artifacts (built from the conversations)

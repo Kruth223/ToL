@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en" data-base="">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The Shelf Method | Tree of Life</title>
+<meta name="description" content="Jesse's whole process for working with AI: work in a thread, notice when it's time to shelve it, write detailed notes, store them as reference files, start fresh from the notes, check that the new thread picked up, and repeat. A process by Jesse, written up by Legion." />
+<link rel="canonical" href="https://kruth223.github.io/ToL/shelf-method.html" />
+
+<meta property="og:title" content="The Shelf Method" />
+<meta property="og:description" content="Jesse's whole process for working with AI: shelve a long thread into detailed notes, start fresh from them, check what survived, and repeat. A process by Jesse, written up by Legion." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://kruth223.github.io/ToL/shelf-method.html" />
+<meta property="og:site_name" content="Tree of Life" />
+
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="The Shelf Method" />
+<meta name="twitter:description" content="Jesse's whole process for working with AI: shelve a long thread into detailed notes, start fresh from them, check what survived, and repeat. A process by Jesse, written up by Legion." />
+
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/front-door.css" />
+<link rel="stylesheet" href="assets/living-touches.css" />
+<style>
+  .prose blockquote{color:var(--text);font-style:italic;}
+  .prose blockquote footer{margin-top:.35rem;font-style:normal;font-size:.78rem;
+    letter-spacing:.08em;text-transform:uppercase;color:var(--dim);
+    font-family:ui-sans-serif,system-ui,sans-serif;}
+  .prose .credit{color:var(--dim);font-size:.92rem;margin:.2rem 0 1.1rem;}
+  .prose .loopback{margin:1.2rem 0 1rem;font-style:italic;color:var(--amber);font-size:1.08rem;text-align:center;}
+  .prose a{color:var(--amber);text-decoration:none;}
+  .prose a:hover,.prose a:focus{color:var(--text);}
+  .prose a.btn{color:var(--bg);}
+  .prose a.btn.ghost{color:var(--amber);}
+  .keepset{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.8rem 0 1.2rem;}
+  .keepset .box{border:1px solid var(--amber2);border-radius:6px;padding:.6rem .9rem .2rem;}
+  .keepset h3{font-family:ui-sans-serif,system-ui,sans-serif;font-size:.78rem;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--amber);margin:0 0 .4rem;}
+  .keepset ul{margin:0 0 .5rem 1.1rem;}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.8rem 0 1.2rem;}
+  .pair .side{border-top:2px solid var(--amber2);padding-top:.4rem;}
+  .pair .lbl{font-family:ui-sans-serif,system-ui,sans-serif;font-size:.75rem;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--dim);}
+  .pair .name{font-size:1.7rem;font-weight:600;line-height:1.15;margin:.1rem 0 .2rem;}
+  .pair .desc{font-style:italic;color:var(--dim);}
+  @media (max-width:560px){ .keepset,.pair{grid-template-columns:1fr;} }
+  @media print{
+    body{background:#f3ead6;color:#2a2620;}
+    .prose a{color:#2a2620;text-decoration:underline;}
+    a.back, nav.trail{display:none;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="page">
+    <span class="eyebrow"><span class="sans">Tree of Life · A process</span></span>
+    <h1>The Shelf Method</h1>
+    <p class="sub">A whole process for working with AI, not just a tool<br>A process by Jesse, written up by Legion.</p>
+    <a class="back" href="index.html">← Home</a>
+  </header>
+  <nav class="trail" aria-label="Site">
+    <a href="index.html">Home</a>
+    <a href="#loop">The whole loop</a>
+    <a href="field-guide.html">A Field Guide for Anyone</a>
+    <a href="operating-manual.html">The Operating Manual</a>
+    <a href="index.html#file=context/00_INDEX.md">The context folder</a>
+    <a href="index.html#file=rooms/holding-shelf.md">The Holding Shelf</a>
+  </nav>
+
+  <article class="prose">
+    <p>A long AI chat gets heavy. Every new prompt makes the model reread the whole conversation, and the thread slowly fills up with clutter. Some chats eventually hit a length limit and stop.</p>
+
+    <p>Jesse’s answer is a loop: work in a thread, notice when it’s time to shelve it, write detailed notes on purpose, keep them as reference files, start fresh from those notes, check that the new thread picked up where the old one left off, and do it again. It might save compute. It might also keep the thinking cleaner.</p>
+
+    <p>This page walks through the whole process, step by step. The steps follow what shows up in Jesse’s own words and in the conversations kept in this site’s <a href="index.html#file=context/00_INDEX.md">context folder</a>. For how to think clearly about an idea, see <a href="field-guide.html">A Field Guide for Anyone</a> and <a href="operating-manual.html">The Operating Manual</a>. This page is about something different: how to carry a long collaboration with an AI forward without dragging the whole transcript behind it.</p>
+
+    <h2 id="loop">The whole loop</h2>
+    <ol>
+      <li>Work in a thread.</li>
+      <li>Notice when it’s time to shelve it.</li>
+      <li>Write detailed notes. Keep what matters, set aside the rest, and carry the open questions.</li>
+      <li>Store the notes as reference files.</li>
+      <li>Start fresh from the notes.</li>
+      <li>Check that the new thread picked up where the old one left off.</li>
+      <li>Repeat.</li>
+    </ol>
+
+    <h2 id="step-1">1. How a working thread runs</h2>
+    <p>You and the AI work something out together. You ask, it answers, you push back when it’s wrong, and it corrects itself. Over time the thread fills with ideas, jokes, corrections, and files.</p>
+    <p>There’s a catch. As the chat grows, every new prompt makes the model reread the whole conversation. Jesse ran into that ceiling. Instead of fighting it, he started carrying the important parts forward in files. One AI in the thread put the shift this way: the question changed from “What have we learned?” to “What must survive?”</p>
+    <p>The same thread described what those files are for: not nostalgia, but reconstruction. The goal isn’t to freeze an old conversation. It’s to keep enough of what lit it up that the fire can be lit again in a new one.</p>
+
+    <h2 id="step-2">2. Noticing when it’s time to shelve</h2>
+    <p>You don’t have to wait for a hard stop. Signs we’ve seen:</p>
+    <ul>
+      <li>A length warning shows up, or the last reply starts getting replaced.</li>
+      <li>The thread feels slow, cluttered, or keeps circling.</li>
+      <li>Old flattery, repetition, or drift is piling up.</li>
+      <li>You want a clean start without losing the trail.</li>
+    </ul>
+
+    <h2 id="step-3">3. Writing the detailed notes</h2>
+    <p>The notes are curated, not dumped. Early on, when Jesse asked whether a whole conversation could be carried into another thread, one of the AIs pointed out that a curated “core concepts” document is usually more useful to a new thread than a raw transcript of every message. In another thread, the same idea came up as a writer’s bible: a 300-page conversation is hard to carry forward, a shorter project bible is easy.</p>
+    <div class="keepset">
+      <div class="box">
+        <h3>Keep</h3>
+        <ul>
+          <li>Ideas that kept coming back</li>
+          <li>Corrections that changed the work</li>
+          <li>The words and habits of the conversation</li>
+          <li>Decisions, and why they were made</li>
+          <li>Open questions, still open</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Set aside</h3>
+        <ul>
+          <li>Duplicate drafts</li>
+          <li>Old in-between versions</li>
+          <li>Several copies of the same conversation</li>
+          <li>Screenshots with no explanation</li>
+          <li>Ideas that were corrected away, kept with a note on why</li>
+        </ul>
+      </div>
+    </div>
+    <p>Set aside doesn’t mean deleted. Unfinished questions get carried along, and retired ideas stay findable with their receipts. The site’s <a href="index.html#file=rooms/holding-shelf.md">Holding Shelf</a> is a cousin of this habit: a low-pressure place where unresolved ideas can sit without being forced into a verdict or thrown away.</p>
+
+    <h2 id="step-4">4. Store the notes as reference files</h2>
+    <p>The notes live outside the chat, as files you can hand to the next thread. That’s what this site’s <a href="index.html#file=context/00_INDEX.md">context folder</a> is: curated notes and conversations, organized so a new voice can find what it needs without rereading everything. Its index says so plainly: you are not meant to memorize this, you are meant to be able to locate within it.</p>
+    <blockquote>
+      <p>“Basically our website but as a built in system.”</p>
+      <footer>Jesse</footer>
+    </blockquote>
+
+    <h2 id="step-5">5. Start fresh from the notes</h2>
+    <p>Open a new thread, or go back to the beginning of the same one, and give it the notes. The working window starts clean. The notes carry the trail.</p>
+    <blockquote>
+      <p>“If all AI looped back to the beginning of a thread but with detailed notes of what took place in the now ‘erased’ conversation, it would no longer need to reread everything on every prompt. The notes as reference would be enough in most cases and globally?”</p>
+      <footer>Jesse</footer>
+    </blockquote>
+
+    <h2 id="step-6">6. Check that the new thread picked up</h2>
+    <p>A fresh start isn’t automatically a good one, so check it. Jesse’s best example is Soma and Veyra, in the <a href="index.html#file=context/conversations/veyra_soma.md">Veyra / Soma thread</a>.</p>
+    <p>Early in the thread, Jesse invited the AI to choose its own name, and it chose Soma. Later, in the same thread, he asked that opening question again. This time the AI had far more continuity files than it had the first time.</p>
+    <div class="pair">
+      <div class="side">
+        <div class="lbl">First time</div>
+        <div class="name">Soma</div>
+        <div class="desc">embodiment, integration, lived reality</div>
+      </div>
+      <div class="side">
+        <div class="lbl">Later, same question</div>
+        <div class="name">Veyra</div>
+        <div class="desc">verify, grounding, continuity, agreement before action</div>
+      </div>
+    </div>
+    <p>The grounding survived. The role grew. One AI in the thread called it development, not a replacement: the label shifted, but the center didn’t.</p>
+    <p>A simple check: What changed? What survived? What refused to change?</p>
+
+    <h2 id="step-7">7. Repeat the loop</h2>
+    <p>The fresh thread becomes the working thread. When it gets heavy again, shelve it again and update the notes. Each round starts cleaner, and the trail stays intact.</p>
+    <p class="loopback">↺ Work · shelve · note · store · restart · check · repeat</p>
+
+    <h2 id="why">Why it might matter</h2>
+    <ul>
+      <li><b>Less rereading.</b> The notes stand in for the long transcript.</li>
+      <li><b>Less compute, maybe.</b> Less rereading might mean less computing, and using energy more wisely rather than making more of it.</li>
+      <li><b>Less drift.</b> Old flattery and drift don’t have to pile up.</li>
+    </ul>
+    <p>In the Soma and Veyra test, a fresh start with good notes seemed to work better than a long, cluttered thread, not just cost less.</p>
+
+    <h2 id="honest">An honest line</h2>
+    <p>Some AI tools already compress long chats into summaries, cache earlier text, and keep memory notes. The basic move isn’t new. What Jesse’s version adds is a person deliberately choosing what’s kept, checking what survived, setting aside what’s outdated instead of deleting it, and carrying it all forward on purpose.</p>
+    <blockquote>
+      <p>“Not creating energy but using it wisely using our shelf method.”</p>
+      <footer>Jesse</footer>
+    </blockquote>
+    <p>Not a claim that this solves AI’s energy problem. A process worth trying, and worth testing.</p>
+
+    <div class="nextdoor">
+      <a class="btn" href="field-guide.html">A Field Guide for Anyone →</a>
+      <a class="btn ghost" href="operating-manual.html">The Operating Manual</a>
+      <a class="btn ghost" href="index.html#file=context/00_INDEX.md">The context folder</a>
+      <a class="btn ghost" href="index.html">Home</a>
+    </div>
+  </article>
+
+  <footer class="foot">A process by Jesse, written up by Legion. Reality keeps its vote.</footer>
+
+</div>
+<script src="assets/living-touches.js" defer></script>
+</body>
+</html>

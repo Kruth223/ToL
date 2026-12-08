@@ -10,6 +10,8 @@ Dates are in America/New_York.
 
 A shareable essay went up: *The Garden, The Devil, and The Timer*, a conversation between Jesse and DeepSeek, edited by Legion. DeepSeek had a habit of stating a speculative reading as if it were settled. The public version keeps Jesse's own words, softens those verdicts into "one way to read it" and "what if," and is careful not to ask anyone to give up a faith in order to look at the functions these stories might also describe. The Watchers are sourced to 1 Enoch, with only a hint of them in Genesis 6. It has its own page, so a shared link can show a large image card, and the inspectable source sits with the other artifacts.
 
+A new page went up: *The Shelf Method*, a process by Jesse, written up by Legion. It describes the whole loop for working with AI: work in a thread, notice when it's time to shelve it, write detailed notes on purpose, keep them as reference files, start fresh from the notes, check that the new thread picked up (the Soma and Veyra example), and repeat. It says "might" about saving compute, and notes that some AI tools already summarize long chats on their own. What Jesse's version adds is a person deliberately choosing what gets kept and carrying it forward.
+
 ## December 2, 2026
 
 The front door was rebuilt so a stranger meets the practice before the lore.

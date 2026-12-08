@@ -131,6 +131,8 @@ ANNOTATIONS = {
       purpose="Shareable essay: a conversation between Jesse and DeepSeek about fear, free will, Babel, and the Watchers, edited by Legion so speculative readings stay speculative."),
   "context/artifacts/The_Garden_The_Devil_and_The_Timer.md": dict(kind="artifact", priority=2, read_after=["garden-devil-timer.html"],
       purpose="Raw source of The Garden, The Devil, and The Timer. Same text as the readable page."),
+  "shelf-method.html": dict(kind="artifact", priority=2, read_after=["operating-manual.html"],
+      purpose="The Shelf Method, a process by Jesse, written up by Legion: the whole loop for carrying a long AI conversation forward through curated notes and reference files, then checking what survived."),
 }
 
 

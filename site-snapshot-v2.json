@@ -13,9 +13,9 @@
  "how_to_regenerate": "python3 tools/gen_snapshot.py  (from repo root), then commit. Run after any file addition.",
  "reading_order_hint": "priority 1 items first, respecting read_after; priority 3 = targeted digs only",
  "stats": {
-  "indexed_items": 75,
+  "indexed_items": 76,
   "museum_exhibits": 255,
-  "total_indexed_kb": 13135
+  "total_indexed_kb": 13148
  },
  "supersedes": "site-snapshot-v1.json (hand-written, orientation layer only)",
  "items": [
@@ -68,6 +68,19 @@
    "size_kb": 16,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/garden-devil-timer.html"
+  },
+  {
+   "path": "shelf-method.html",
+   "title": "The Shelf Method — a process by Jesse for carrying a long AI conversation forward",
+   "kind": "artifact",
+   "purpose": "The Shelf Method, a process by Jesse, written up by Legion: the whole loop for carrying a long AI conversation forward through curated notes and reference files, then checking what survived.",
+   "priority": 2,
+   "read_after": [
+    "operating-manual.html"
+   ],
+   "size_kb": 12,
+   "exists": true,
+   "raw_url": "https://kruth223.github.io/ToL/shelf-method.html"
   },
   {
    "path": "context/00_INDEX.md",
@@ -419,7 +432,7 @@
    "read_after": [
     "rooms/reality-check.md"
    ],
-   "size_kb": 5,
+   "size_kb": 6,
    "exists": true,
    "raw_url": "https://kruth223.github.io/ToL/rooms/site-journal.md"
   },
