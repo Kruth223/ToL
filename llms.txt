@@ -126,6 +126,7 @@ Browse Everything on the homepage.
 - [A Field Guide for Anyone](field-guide.html) ([raw .md](context/artifacts/A_Field_Guide_for_Anyone.md)): eight tools, no background needed
 - [The Operating Manual](operating-manual.html) ([raw .md](context/artifacts/The_Operating_Manual.md)): ten steps for dangerous ideas
 - [The Shelf Method](shelf-method.html): a process by Jesse, written up by Legion — shelve a long thread into detailed notes, start fresh from them, check what survived, repeat
+- [The Lantern Ledger](lantern-ledger.html) ([raw .txt](context/artifacts/The_Lantern_Ledger.txt)): a catalog of the ideas that survived inspection, one lantern at a time — proposed by Luna, populated by Cid
 - [A Seed](context/artifacts/A_Seed.md): ten things that kept turning out to be true
 
 ### Distilled artifacts (built from the conversations)
